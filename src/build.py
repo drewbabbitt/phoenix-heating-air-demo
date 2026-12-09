@@ -364,7 +364,7 @@ page('financing/', 'Financing and rebates', 'Financing options and utility rebat
 
 # About
 page('about/', 'About us', 'Phoenix Heating & Air is a family-owned HVAC contractor in Ceres, CA with 20 years in the trade. CSLB Lic. #1135124.',
-     pg_hero('About Phoenix Heating &amp; Air', 'Owner-operated out of Ceres, with 20 years in the trade and a simple promise: rising above the rest to keep you comfortable.', [('About', None)], slot='about')
+     pg_hero('About Phoenix Heating & Air', 'Owner-operated out of Ceres, with 20 years in the trade and a simple promise: rising above the rest to keep you comfortable.', [('About', None)], slot='about')
      + TEAM + PROCESS + AREA + MID_JS + cta_band('Work with a local crew.'), active='about/')
 
 # Reviews (data refreshed daily by src/fetch_reviews.py via the official APIs)
