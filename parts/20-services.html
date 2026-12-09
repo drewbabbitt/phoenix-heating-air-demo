@@ -1,0 +1,152 @@
+<style>
+.s-services .s-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:48px}
+.s-services .s-head .lead{max-width:34em}
+.s-services .s-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.s-services .s-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s}
+.s-services .s-card:hover{border-color:var(--soft)}
+.s-services .s-card .icon{margin-bottom:8px}
+.s-services .s-card h3{font-size:18px}
+.s-services .s-card p{font-size:15px;line-height:1.55;color:var(--soft);flex:1}
+.s-services .s-more{font-size:15px;font-weight:600;color:var(--brand-ink);text-decoration:none;align-self:flex-start;padding-block:4px}
+.s-services .s-more:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1000px){.s-services .s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.s-services .s-head{grid-template-columns:minmax(0,1fr);margin-bottom:32px}}
+@media(max-width:560px){.s-services .s-grid{grid-template-columns:minmax(0,1fr)}}
+
+.s-tools{background:var(--surface);border-block:1px solid var(--line)}
+.s-tools .t-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 72px;align-items:start}
+.s-tools .t-copy h2{margin-bottom:20px;max-width:14em}
+.s-tools .t-copy p{color:var(--soft);max-width:34em}
+.s-tools .t-copy p+p{margin-top:14px}
+.s-tools .t-copy strong{color:var(--ink);font-weight:600}
+.s-tools .t-chart{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.s-tools .t-bars{display:flex;gap:6px;height:140px;align-items:stretch}
+.s-tools .t-col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;text-align:center}
+.s-tools .t-val{font-size:12px;line-height:1;color:var(--soft);font-variant-numeric:tabular-nums;margin-bottom:6px}
+.s-tools .t-col.hot .t-val{color:var(--ink);font-weight:600}
+.s-tools .t-bar{background:color-mix(in srgb,var(--ink) 18%,transparent);border-radius:2px 2px 0 0}
+.s-tools .t-col.hot .t-bar{background:var(--brand)}
+.s-tools .t-mon{display:flex;gap:6px;border-top:1px solid var(--ink);padding-top:6px;margin-bottom:12px}
+.s-tools .t-mon span{flex:1 1 0;min-width:0;text-align:center;font-size:12px;color:var(--soft)}
+.s-tools .t-panel{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:28px}
+.s-tools .t-panel h3{margin-bottom:6px}
+.s-tools .t-panel>.note{margin-bottom:20px}
+.s-tools .t-field+.t-field{margin-top:12px}
+.s-tools .t-label{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:500}
+.s-tools .t-label output{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.s-tools input[type=range]{width:100%;height:44px;padding:0;margin:0;border:0;border-radius:0;background:transparent;accent-color:var(--brand);cursor:pointer;display:block}
+.s-tools .t-scale{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums;margin-top:-6px}
+.s-tools .t-result{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.s-tools .t-score{font:700 40px/1 Archivo,Inter,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.s-tools .t-score small{font:500 13px Inter,sans-serif;letter-spacing:0;color:var(--soft);margin-left:8px}
+.s-tools .t-verdict{font:600 19px/1.3 Archivo,Inter,sans-serif;margin-top:12px}
+.s-tools .t-verdict.ok{color:var(--ok)}.s-tools .t-verdict.mid{color:var(--ink)}.s-tools .t-verdict.rep{color:var(--brand-ink)}
+.s-tools .t-why{font-size:15px;color:var(--soft);margin-top:6px}
+.s-tools .t-panel .btn{margin-top:24px}
+@media(max-width:900px){.s-tools .t-cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){.s-tools .t-panel{padding:20px}.s-tools .t-bars,.s-tools .t-mon{gap:4px}}
+</style>
+
+<section id="services" class="s-services band" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="s-head">
+      <h2 id="svc-title">Complete heating and cooling service</h2>
+      <p class="lead">Repair, replacement and maintenance for homes and light commercial buildings across Ceres, Modesto, Turlock and Stanislaus County, from a team with 20 years in the trade.</p>
+    </div>
+    <div class="s-grid" id="svc-grid"></div>
+  </div>
+</section>
+
+<section class="s-tools band" aria-labelledby="tool-title">
+  <div class="wrap t-cols">
+    <div class="t-copy">
+      <h2 id="tool-title">Repair or replace? Get a straight answer.</h2>
+      <p>The rule of thumb most technicians use: multiply the age of the system by the repair estimate. <strong>If the result is over about 5,000, replacement usually makes more sense</strong> than putting more money into the old unit.</p>
+      <p>It matters more here than in most places. Modesto's average daily highs run from the high 80s to the mid 90s °F from June through September, so a system works hard for four months a year and wear adds up quickly.</p>
+      <figure class="t-chart" style="margin-inline:0;margin-bottom:0">
+        <div class="t-bars" id="tool-bars" role="img" aria-label="Average daily high in Modesto by month: January 55, February 61, March 67, April 73, May 81, June 88, July 94, August 93, September 88, October 78, November 64, December 55 degrees Fahrenheit."></div>
+        <div class="t-mon" id="tool-months" aria-hidden="true"></div>
+        <figcaption class="note">Average daily high in Modesto, °F (about, NOAA 1991–2020 normals)</figcaption>
+      </figure>
+    </div>
+
+    <div class="t-panel">
+      <h3>Repair or replace calculator</h3>
+      <p class="note">A starting point, not a quote. We'll confirm on site.</p>
+      <div class="t-field">
+        <label class="t-label" for="tool-age">System age <output id="tool-age-out" for="tool-age">14 years</output></label>
+        <input type="range" id="tool-age" min="1" max="25" step="1" value="14">
+        <div class="t-scale" aria-hidden="true"><span>1 yr</span><span>25 yrs</span></div>
+      </div>
+      <div class="t-field">
+        <label class="t-label" for="tool-cost">Repair estimate <output id="tool-cost-out" for="tool-cost">$450</output></label>
+        <input type="range" id="tool-cost" min="100" max="4000" step="50" value="450">
+        <div class="t-scale" aria-hidden="true"><span>$100</span><span>$4,000</span></div>
+      </div>
+      <div class="t-result" aria-live="polite">
+        <div class="t-score"><span id="tool-score">6,300</span><small>age × cost</small></div>
+        <p class="t-verdict mid" id="tool-verdict">Get both options quoted</p>
+        <p class="t-why" id="tool-why"></p>
+      </div>
+      <a class="btn btn-primary" href="#book">Schedule a free assessment</a>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+  const ic = {
+    unit:'<rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="12" cy="11" r="4"/><path d="M12 8.5v5M9.5 11h5M6 21v-3M18 21v-3"/>',
+    flame:'<path d="M12 3c.8 3.4 5 5.4 5 10.2a5 5 0 0 1-10 0c0-2.4 1.3-4 2.6-5.1.2 1.6 1 2.7 2.3 3.1-.6-3 .1-5.6.1-8.2z"/>',
+    cycle:'<path d="M20 11a8 8 0 0 0-14.6-4.4L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.6 4.4L20 16"/><path d="M20 21v-5h-5"/>',
+    duct:'<path d="M3 5h9a7 7 0 0 1 7 7v9"/><path d="M3 11h8a2 2 0 0 1 2 2v8"/><path d="M7 5v6M14 9l-2 3"/>',
+    air:'<path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h7"/>',
+    stat:'<rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="12" cy="11" r="4"/><path d="M12 11l2-2M9 17.5h6"/>',
+    bldg:'<path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M2.5 21h19M8 8h3M8 12h3M8 16h3"/>',
+    wrench:'<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>'
+  };
+  const services = [
+    ['wrench','AC repair','Diagnosis and repair for systems that won’t cool, short-cycle or ice up, on all major brands.'],
+    ['unit','AC installation','High-efficiency systems sized with a proper load calculation, so the unit fits the house instead of guessing.'],
+    ['flame','Furnace repair & replacement','Gas and electric furnace repair, safety checks and replacement when a repair no longer pays off.'],
+    ['cycle','Heat pumps & ductless mini-splits','One system for heating and cooling, or ductless zones for additions, garages and rooms that never feel right.'],
+    ['duct','Ductwork repair & sealing','Leaky or crushed ducts waste conditioned air. We find the losses and repair, seal or replace runs.'],
+    ['air','Indoor air quality & filtration','Filtration and purification for Valley dust, pollen and wildfire smoke season.'],
+    ['stat','Smart thermostats','Installed and set up for PG&E, MID or TID time-of-use rates, so the system runs when power costs less.'],
+    ['bldg','Commercial rooftop units','Service, repair and replacement for package and rooftop units on offices, shops and light commercial buildings.']
+  ];
+  document.getElementById('svc-grid').innerHTML = services.map(([k,t,d]) => `
+    <article class="s-card">
+      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">${ic[k]}</svg></div>
+      <h3>${t}</h3>
+      <p>${d}</p>
+      <a class="s-more" href="#book" aria-label="Learn more about ${t.replace('&','and')}">Learn more →</a>
+    </article>`).join('');
+
+  const temps = [['J',55],['F',61],['M',67],['A',73],['M',81],['J',88],['J',94],['A',93],['S',88],['O',78],['N',64],['D',55]];
+  const max = 100;
+  document.getElementById('tool-bars').innerHTML = temps.map(([m,v],i) => `
+    <div class="t-col${i>=5&&i<=8?' hot':''}"><span class="t-val">${v}</span><div class="t-bar" style="height:${(v/max*112).toFixed(1)}px"></div></div>`).join('');
+  document.getElementById('tool-months').innerHTML = temps.map(([m]) => `<span>${m}</span>`).join('');
+
+  const $ = id => document.getElementById('tool-' + id);
+  const fmt = n => n.toLocaleString('en-US');
+  const update = () => {
+    const age = +$('age').value, cost = +$('cost').value, score = age * cost;
+    $('age-out').textContent = age + (age === 1 ? ' year' : ' years');
+    $('cost-out').textContent = '$' + fmt(cost);
+    $('score').textContent = fmt(score);
+    const v = $('verdict');
+    let msg, cls, why;
+    if (score < 5000) { msg = 'Repair is the better value'; cls = 'ok'; why = 'under 5,000, so the repair is usually worth it.'; }
+    else if (score <= 7500) { msg = 'Get both options quoted'; cls = 'mid'; why = 'between 5,000 and 7,500, so compare a repair against a new system.'; }
+    else { msg = 'Replacement is likely the better value'; cls = 'rep'; why = 'over 7,500, so a new system usually costs less over time.'; }
+    v.textContent = msg;
+    v.className = 't-verdict ' + cls;
+    $('why').textContent = `${age} ${age === 1 ? 'year' : 'years'} × $${fmt(cost)} = ${fmt(score)}, which is ${why}`;
+  };
+  $('age').addEventListener('input', update);
+  $('cost').addEventListener('input', update);
+  update();
+}
+</script>

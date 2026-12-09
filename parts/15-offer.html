@@ -1,0 +1,73 @@
+<style>
+.s-offer.band{padding-block:clamp(56px,6vw,88px)}
+.s-offer .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.s-offer .s-coupon{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border-radius:16px;overflow:hidden;background:var(--navy);color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 16px 40px rgba(29,33,39,.18)}
+.s-offer .s-coupon-l{padding:clamp(24px,3vw,36px);background:var(--navy-2);border-right:2px dashed rgba(255,255,255,.25);display:flex;flex-direction:column;justify-content:center}
+.s-offer .s-coupon-k{font-size:14px;font-weight:600;color:#ffd9cf}
+.s-offer .s-price{font:800 clamp(56px,7vw,84px)/1 Archivo,sans-serif;letter-spacing:-.03em;margin:10px 0 6px;white-space:nowrap}
+.s-offer .s-price sup{font-size:.42em;vertical-align:.95em;margin-left:2px}
+.s-offer .s-coupon-l h3{font-size:20px;line-height:1.25}
+.s-offer .s-coupon-r{padding:clamp(24px,3vw,36px);display:flex;flex-direction:column}
+.s-offer .s-coupon-r h4{font:600 17px Archivo,sans-serif;margin:0 0 14px}
+.s-offer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15.5px;color:#fde7e2}
+.s-offer li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px}
+.s-offer li svg{width:18px;height:18px;margin-top:3px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.s-offer .s-coupon-r .btn{margin-top:auto;align-self:flex-start}
+.s-offer .s-coupon-r .btn-primary{margin-top:24px;background:#fff;color:var(--brand-ink)}.s-offer .s-coupon-r .btn-primary:hover{background:#fdeeea}
+.s-offer .s-coupon-fine{font-size:12.5px;color:#f3c3b8;margin-top:12px}
+.s-offer .s-side{display:grid;gap:16px}
+.s-offer .s-mini{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg)}
+.s-offer .s-mini h3{font-size:18px}
+.s-offer .s-mini p{font-size:15px;color:var(--soft);margin-top:4px}
+.s-offer .s-mini a{color:var(--brand-ink);font-weight:600;font-size:15px;text-decoration:none;display:inline-block;margin-top:8px}
+.s-offer .s-mini a:hover{text-decoration:underline}
+.s-offer-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.s-offer-head p{color:var(--soft)}
+@media(max-width:960px){.s-offer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.s-offer .s-coupon{grid-template-columns:minmax(0,1fr)}.s-offer .s-coupon-l{border-right:0;border-bottom:2px dashed rgba(255,255,255,.25)}}
+/* services: Fuse-style feature cards */
+.s-services .s-card:nth-child(1),.s-services .s-card:nth-child(6){background:#1d2127;border-color:transparent;color:#fff}
+.s-services .s-card:nth-child(1) p,.s-services .s-card:nth-child(6) p{color:#c9ccd2}
+.s-services .s-card:nth-child(1) .icon,.s-services .s-card:nth-child(6) .icon{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#ff8a73}
+.s-services .s-card:nth-child(1) .s-more,.s-services .s-card:nth-child(6) .s-more{color:#ffd9cf}
+.s-services .s-card:hover{border-color:var(--brand)}
+.s-services .s-card .icon{color:var(--brand)}
+/* floating text-us (desktop) */
+.s-textus{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:max(20px,env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:10px;background:#1d2127;color:#fff;text-decoration:none;font:600 15px Inter,sans-serif;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 8px 24px rgba(29,33,39,.3)}
+.s-textus:hover{background:#000}
+.s-textus i{width:30px;height:30px;border-radius:50%;background:var(--brand);display:grid;place-items:center}
+.s-textus svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:600px){.s-textus{display:none}}
+</style>
+
+<section class="s-offer band" aria-labelledby="offer-title">
+  <div class="wrap">
+    <div class="s-offer-head"><h2 id="offer-title">Current specials</h2><p>Mention the offer when you call or book online.</p></div>
+    <div class="s-coupon">
+      <div class="s-coupon-l">
+        <span class="s-coupon-k">Seasonal tune-up</span>
+        <div class="s-price">$79<sup>.99</sup></div>
+        <h3>Maintenance and thorough inspection</h3>
+      </div>
+      <div class="s-coupon-r">
+        <h4>Tune-ups that keep you cool</h4>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Full system inspection</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Clean and safety check</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Performance testing</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Expert recommendations</li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Honest, reliable service</li>
+        </ul>
+        <a class="btn btn-primary" href="#book">Book this tune-up</a>
+        <p class="s-coupon-fine">One system per visit. Ask about pricing for additional units.</p>
+      </div>
+    </div>
+    <div class="s-side">
+      <div class="s-mini"><span class="icon"><svg viewBox="0 0 24 24"><path d="M9 11V7a3 3 0 0 1 6 0v4"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg></span><div><h3>Free estimates on new systems</h3><p>Written repair and replacement options side by side, with no pressure.</p><a href="#contact">Request an estimate →</a></div></div>
+      <div class="s-mini"><span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><div><h3>Financing available</h3><p>Monthly payment options on qualifying equipment.</p><a href="#contact">Ask about financing →</a></div></div>
+      <div class="s-mini"><span class="icon"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></svg></span><div><h3>24/7 emergency service</h3><p>No cooling on a 105° day or no heat on a cold night? We answer.</p><a href="tel:+12096062800">Call (209) 606-2800 →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<a class="s-textus" href="sms:+12096062800"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Text us (209) 606-2800</a>

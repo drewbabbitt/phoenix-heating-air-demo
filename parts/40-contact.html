@@ -1,0 +1,247 @@
+<style>
+.s-contact .ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:start}
+.s-contact .lead{margin-top:16px}
+.s-contact .ct-phone{margin-top:32px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.s-contact .ct-phone-label{font-size:14px;color:var(--soft)}
+.s-contact .ct-phone a{display:inline-block;margin-top:4px;font:700 clamp(30px,3.4vw,36px)/1.15 Archivo,Inter,sans-serif;letter-spacing:-.02em;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.s-contact .ct-phone a:hover{color:var(--brand-ink)}
+.s-contact .ct-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}
+.s-contact .ct-list li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:14px;align-items:start;font-size:16px}
+.s-contact .ct-list svg{width:20px;height:20px;margin-top:2px;fill:none;stroke:var(--brand);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.s-contact .ct-list strong{display:block;font-weight:600}
+.s-contact .ct-list span{color:var(--soft)}
+.s-contact .ct-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:28px}
+.s-contact .ct-card h3{margin-bottom:6px}
+.s-contact .ct-card>p{font-size:15px;color:var(--soft);margin-bottom:22px}
+.s-contact .ct-form{display:grid;gap:18px}
+.s-contact .ct-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.s-contact .ct-field{display:grid;gap:6px}
+.s-contact .ct-field label{font-size:14px;font-weight:500}
+.s-contact textarea{resize:vertical;min-height:110px;line-height:1.5}
+.s-contact input::placeholder,.s-contact textarea::placeholder{color:var(--soft);opacity:.8}
+.s-contact .ct-check{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}
+.s-contact .ct-check input{width:18px;height:18px;padding:0;margin:3px 0 0;flex:none;accent-color:var(--brand)}
+.s-contact .ct-submit{width:100%}
+.s-contact .ct-error{font-size:14px;color:var(--brand-ink);font-weight:500}
+.s-contact .ct-error:empty{display:none}
+.s-contact [aria-invalid=true]{border-color:var(--brand-ink)}
+.s-contact .ct-done{display:grid;gap:12px}
+.s-contact .ct-done[hidden],.s-contact .ct-form[hidden]{display:none}
+.s-contact .ct-done svg{width:28px;height:28px;fill:none;stroke:var(--ok);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s-contact .ct-done p{color:var(--soft)}
+@media(max-width:860px){.s-contact .ct-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.s-contact .ct-row{grid-template-columns:minmax(0,1fr)}.s-contact .ct-card{padding:22px}}
+
+.s-faq{background:var(--surface);border-top:1px solid var(--line)}
+.s-faq .fq-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,88px);align-items:start}
+.s-faq .lead{margin-top:16px;font-size:17px}
+.s-faq .btn{margin-top:28px}
+.s-faq .fq-list{border-top:1px solid var(--line)}
+.s-faq details{border-bottom:1px solid var(--line)}
+.s-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;font-size:18px;font-weight:600;line-height:1.35}
+.s-faq summary::-webkit-details-marker{display:none}
+.s-faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:4px}
+.s-faq .fq-pm{position:relative;width:14px;height:14px;flex:none}
+.s-faq .fq-pm::before,.s-faq .fq-pm::after{content:"";position:absolute;left:0;top:6px;width:14px;height:2px;border-radius:1px;background:var(--soft);transition:transform .2s}
+.s-faq .fq-pm::after{transform:rotate(90deg)}
+.s-faq details[open] .fq-pm::after{transform:rotate(0)}
+.s-faq summary:hover .fq-pm::before,.s-faq summary:hover .fq-pm::after{background:var(--ink)}
+.s-faq details p{padding:0 32px 24px 0;color:var(--soft);max-width:40em}
+@media(max-width:860px){.s-faq .fq-grid{grid-template-columns:minmax(0,1fr)}}
+
+.s-footer{background:var(--deep);color:var(--on-deep);font-size:15px}
+.s-footer .ft-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px}
+.s-footer .ft-brand{display:flex;align-items:center;gap:10px;font:700 18px Archivo,Inter,sans-serif;letter-spacing:-.01em}
+.s-footer .ft-brand svg{width:26px;height:26px;flex:none}
+.s-footer .ft-tag{margin-top:14px;color:var(--on-deep-soft);max-width:22em}
+.s-footer h4{font-size:14px;font-weight:600;letter-spacing:0;margin-bottom:14px;color:var(--on-deep)}
+.s-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;color:var(--on-deep-soft)}
+.s-footer a{color:var(--on-deep-soft);text-decoration:none}
+.s-footer a:hover{color:var(--on-deep)}
+.s-footer .ft-nw{white-space:nowrap}
+.s-footer .ft-bottom{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13px;color:var(--on-deep-soft)}
+@media(max-width:860px){.s-footer .ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.s-footer .ft-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:600px){.band.s-footer{padding-bottom:calc(56px + 68px + env(safe-area-inset-bottom,0px))}}
+
+.s-mbar{display:none}
+@media(max-width:600px){
+.s-mbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.s-mbar .btn{padding:0 12px}
+}
+</style>
+
+<section id="contact" class="s-contact band">
+  <div class="wrap ct-grid">
+    <div>
+      <h2>Request a free estimate</h2>
+      <p class="lead">Estimates for new systems are free. Send the form and we'll call you back within the hour during business hours. If your system is down right now, call us instead.</p>
+      <div class="ct-phone">
+        <div class="ct-phone-label">Call or text</div>
+        <a href="tel:+12096062800">(209) 606-2800</a>
+      </div>
+      <ul class="ct-list">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div><strong>2818 Morgan Rd</strong><span>Ceres, CA 95307</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <div><strong>Office hours</strong><span>Mon–Sat, 7 am–6 pm</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></svg>
+          <div><strong>Emergency service 24/7</strong><span>Nights, weekends and holidays</span></div></li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><strong>Email</strong><span>Info.phoenixheatingair@gmail.com</span></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="ct-card">
+      <form class="ct-form" id="ct-form" novalidate>
+        <div>
+          <h3>Tell us what's going on</h3>
+          <p class="note">Takes about a minute. We'll confirm a time by phone.</p>
+        </div>
+        <div class="ct-row">
+          <div class="ct-field"><label for="ct-name">Name</label><input id="ct-name" name="name" autocomplete="name" required></div>
+          <div class="ct-field"><label for="ct-phone">Phone</label><input id="ct-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="ct-row">
+          <div class="ct-field"><label for="ct-zip">ZIP code</label><input id="ct-zip" name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="10"></div>
+          <div class="ct-field"><label for="ct-need">What do you need?</label>
+            <select id="ct-need" name="need">
+              <option>AC repair</option><option>Heating repair</option><option>New system estimate</option>
+              <option>Maintenance / tune-up</option><option>Ductwork or air quality</option><option>Commercial</option>
+            </select>
+          </div>
+        </div>
+        <div class="ct-field"><label for="ct-msg">Message</label><textarea id="ct-msg" name="message" rows="4" placeholder="Upstairs isn't cooling, system is about 15 years old"></textarea></div>
+        <label class="ct-check" for="ct-sms"><input id="ct-sms" name="sms" type="checkbox" checked> Text me updates about my appointment</label>
+        <p class="ct-error" id="ct-error" role="alert" aria-live="polite"></p>
+        <button class="btn btn-primary ct-submit" id="ct-submit" type="submit">Request estimate</button>
+      </form>
+      <div class="ct-done" id="ct-done" hidden tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16 10"/></svg>
+        <h3 id="ct-done-title">Request received</h3>
+        <p id="ct-done-msg"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-faq band">
+  <div class="wrap fq-grid">
+    <div>
+      <h2>Common questions</h2>
+      <p class="lead">Short answers to what people ask most. For anything else, call and talk to us directly.</p>
+      <a class="btn btn-secondary" href="tel:+12096062800">Call (209) 606-2800</a>
+    </div>
+    <div class="fq-list">
+      <details>
+        <summary>Do you offer financing?<span class="fq-pm" aria-hidden="true"></span></summary>
+        <p>Ask about financing when we quote a new system. We'll go over the options available at the time so you can compare monthly cost against paying up front.</p>
+      </details>
+      <details>
+        <summary>What brands do you service?<span class="fq-pm" aria-hidden="true"></span></summary>
+        <p>All major brands, including Carrier, Trane, Lennox, Goodman, Rheem, Daikin and American Standard, plus older systems that are no longer made.</p>
+      </details>
+      <details>
+        <summary>How fast can you get here?<span class="fq-pm" aria-hidden="true"></span></summary>
+        <p>In most cases same-day or next-morning in Ceres, Modesto and Turlock. For a system that's down, call and we'll give you a time on the phone.</p>
+      </details>
+      <details>
+        <summary>Do you charge more for nights and weekends?<span class="fq-pm" aria-hidden="true"></span></summary>
+        <p>After-hours visits have a separate rate. We quote it on the phone before we send anyone, so there are no surprises.</p>
+      </details>
+      <details>
+        <summary>How often should my system be serviced?<span class="fq-pm" aria-hidden="true"></span></summary>
+        <p>Twice a year: the AC in spring and the heating in fall. Valley summers are hard on equipment, and a tune-up before the heat catches most problems early.</p>
+      </details>
+      <details>
+        <summary>Are you licensed and insured?<span class="fq-pm" aria-hidden="true"></span></summary>
+        <p>Yes. Phoenix Heating &amp; Air is a CSLB licensed contractor (Lic. #1135124) and fully insured.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="s-footer band">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-brand">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--brand)" d="M12 2 19 12.5a7 7 0 0 1-14 0L9 7l3 4.5z"/><path fill="var(--deep)" d="M12 13.5 14.6 17a2.8 2.8 0 0 1-5.2 0z"/></svg>
+          Phoenix Heating &amp; Air
+        </div>
+        <p class="ft-tag">Heating and air conditioning service in Ceres, Modesto and Stanislaus County.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">AC repair</a></li>
+          <li><a href="#services">Furnace repair</a></li>
+          <li><a href="#services">Heat pumps</a></li>
+          <li><a href="#plans">Maintenance plans</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>2818 Morgan Rd<br>Ceres, CA 95307</li>
+          <li><a class="ft-nw" href="tel:+12096062800">(209) 606-2800</a></li>
+          <li>Info.phoenixheatingair@gmail.com</li>
+          <li>phoenixheatandair.com</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon–Sat, 7 am–6 pm</li>
+          <li>Emergency service 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2026 Phoenix Heating &amp; Air · CSLB Lic. #1135124</span>
+      <span>Website by Drew Babbitt</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="s-mbar" aria-label="Quick actions">
+  <a class="btn btn-secondary" href="tel:+12096062800">Call now</a>
+  <a class="btn btn-primary" href="#book">Book service</a>
+</nav>
+
+<script>
+{
+  const form = document.getElementById('ct-form');
+  const nameEl = document.getElementById('ct-name');
+  const phoneEl = document.getElementById('ct-phone');
+  const err = document.getElementById('ct-error');
+  const done = document.getElementById('ct-done');
+  const msg = document.getElementById('ct-done-msg');
+  [nameEl, phoneEl].forEach(el => el.addEventListener('input', () => { el.removeAttribute('aria-invalid'); err.textContent = ''; }));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = nameEl.value.trim();
+    const digits = phoneEl.value.replace(/\D/g, '');
+    if (!name || digits.length < 10) {
+      if (!name) nameEl.setAttribute('aria-invalid', 'true');
+      if (digits.length < 10) phoneEl.setAttribute('aria-invalid', 'true');
+      err.textContent = !name && digits.length < 10 ? 'Please enter your name and a phone number.'
+        : !name ? 'Please enter your name.' : 'Please enter a 10-digit phone number so we can call you back.';
+      (!name ? nameEl : phoneEl).focus();
+      return;
+    }
+    const first = name.split(/\s+/)[0];
+    msg.textContent = 'Thanks, ' + first + ". On the live site this goes straight to the Phoenix office and you'll get a confirmation text. Preview only, nothing was sent.";
+    form.hidden = true;
+    done.hidden = false;
+    done.focus();
+  });
+}
+</script>
