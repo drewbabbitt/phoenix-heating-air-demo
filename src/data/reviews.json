@@ -1,0 +1,16 @@
+{
+  "yelp": {
+    "rating": 5.0,
+    "count": 4,
+    "url": "https://www.yelp.com/biz/phoenix-heating-and-air-ceres",
+    "updated": "2026-12-09",
+    "reviews": []
+  },
+  "google": {
+    "rating": null,
+    "count": null,
+    "url": null,
+    "updated": null,
+    "reviews": []
+  }
+}

@@ -143,7 +143,7 @@ for old, new in [('href="#services">AC repair', f'href="{BASE}services/ac-repair
                  ('href="#plans">Maintenance plans', f'href="{BASE}maintenance-plans/">Maintenance plans')]:
     FOOTER_HTML = FOOTER_HTML.replace(old, new)
 FOOTER_HTML = FOOTER_HTML.replace('<li>phoenixheatandair.com</li>',
-    f'<li><a href="{BASE}service-area/">Service area</a></li><li><a href="{BASE}faq/">FAQ</a></li><li><a href="{BASE}reviews/">Reviews</a></li><li><a href="{BASE}privacy/">Privacy</a></li>')
+    f'<li><a href="{BASE}service-area/">Service area</a></li><li><a href="{BASE}faq/">FAQ</a></li><li><a href="{BASE}reviews/">Reviews</a></li><li><a href="{BASE}privacy/">Privacy</a></li><li><a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">Verify Lic. #1135124 at CSLB</a></li>')
 MBAR_HTML = MBAR.replace('href="#book"', f'href="{BASE}book/"')
 
 def localize(body, home):
@@ -239,6 +239,9 @@ def card(href, ic, title, text):
     return f'<a class="mcard" href="{href}">{icon(ic)}<h3>{e(title)}</h3><p>{e(text)}</p><span class="more">Learn more →</span></a>'
 
 # ------------------------------------------------------------ pages --------
+RV = json.loads((DATA / 'reviews.json').read_text())
+YR = RV['yelp']
+HERO = HERO.replace('<b>5.0</b> on Yelp', f'<b>{YR["rating"]:.1f}</b> on Yelp ({YR["count"]} reviews)')
 # Home
 page('', 'Home', 'Heating and air conditioning repair, installation and maintenance in Ceres, Modesto and Stanislaus County. Family-owned, CSLB Lic. #1135124.',
      HERO + TRUST + HERO_JS + OFFER + TEAM + SERVICES_GRID + TOOLS + SVC_JS + PLANS + MONEY + AREA + PROCESS + MID_JS + CONTACT + FAQ + CT_JS,
@@ -304,21 +307,46 @@ page('specials/', 'Specials', 'Current Phoenix Heating & Air specials: $79.99 ma
 # Financing & rebates
 page('financing/', 'Financing and rebates', 'Financing options and utility rebates for new heating and cooling systems in the Central Valley.',
      pg_hero('Financing and rebates', 'Monthly payment options on qualifying equipment, and help with PG&amp;E, MID and TID rebates.', [('Financing and rebates', None)])
-     + MONEY + TOOLS + SVC_JS + cta_band('Ask about financing on a new system.'))
+     + MONEY + f"""<section class="band"><div class="wrap"><h2>Rebate programs by utility</h2><p class="lead">Programs change during the year. We check current offers for your address before you choose equipment.</p>
+<div class="cards3 refs">
+  <a class="mcard" href="https://www.tid.org/">{icon("building")}<h3>TID customers</h3><p>Turlock Irrigation District serves Turlock, Ceres, Hughson, Denair, Keyes and nearby areas.</p><span class="more">Visit tid.org →</span></a>
+  <a class="mcard" href="https://www.mid.org/">{icon("building")}<h3>MID customers</h3><p>Modesto Irrigation District serves Modesto and surrounding areas.</p><span class="more">Visit mid.org →</span></a>
+  <a class="mcard" href="https://www.pge.com/">{icon("flame")}<h3>PG&amp;E customers</h3><p>PG&amp;E provides natural gas and, in some areas, electric service.</p><span class="more">Visit pge.com →</span></a>
+</div>
+<p class="note">Also see the <a href="https://www.energystar.gov/rebate-finder">ENERGY STAR rebate finder</a> and <a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">verify our license at CSLB</a>.</p>
+</div></section>""" + TOOLS + SVC_JS + cta_band('Ask about financing on a new system.'))
 
 # About
 page('about/', 'About us', 'Phoenix Heating & Air is a family-owned HVAC contractor in Ceres, CA with 20 years in the trade. CSLB Lic. #1135124.',
      pg_hero('About Phoenix Heating &amp; Air', 'Owner-operated out of Ceres, with 20 years in the trade and a simple promise: rising above the rest to keep you comfortable.', [('About', None)])
      + TEAM + PROCESS + AREA + MID_JS + cta_band('Work with a local crew.'), active='about/')
 
-# Reviews
-page('reviews/', 'Reviews', 'Phoenix Heating & Air is rated 5.0 on Yelp. Read reviews and share your experience.',
-     pg_hero('Customer reviews', 'Rated 5.0 on Yelp. Reviews from Yelp and Google will display here once the live site is connected.', [('Reviews', None)])
-     + f'''<section class="band"><div class="wrap rv-grid">
-  <div class="rv-card"><span class="rv-src">Yelp</span><strong>5.0</strong><div class="rv-stars">★★★★★</div><p>Every review so far is five stars.</p><a class="btn btn-secondary" href="https://www.yelp.com/biz/phoenix-heating-and-air-ceres">Read on Yelp</a></div>
-  <div class="rv-card"><span class="rv-src">Google</span><strong>—</strong><div class="rv-stars muted">★★★★★</div><p>Google reviews connect at launch.</p><span class="btn btn-secondary is-off">Coming at launch</span></div>
-  <div class="rv-card rv-ask"><h3>Had a great visit?</h3><p>Reviews help neighbors find a contractor they can trust. It takes about a minute.</p><a class="btn btn-primary" href="https://www.yelp.com/biz/phoenix-heating-and-air-ceres">Leave a review</a></div>
-</div></section>''' + cta_band('Join our five-star customers.'))
+# Reviews (data refreshed daily by src/fetch_reviews.py via the official APIs)
+def stars(n):
+    n = round(n or 0)
+    return '★' * n + '<span class="muted">' + '★' * (5 - n) + '</span>'
+
+def src_card(key, label):
+    d = RV[key]
+    if d.get('rating'):
+        return (f'<div class="rv-card"><span class="rv-src">{label}</span><strong>{d["rating"]:.1f}</strong>'
+                f'<div class="rv-stars">{stars(d["rating"])}</div><p class="rv-upd">{d["count"]} reviews · updated {e(d["updated"])}</p>'
+                f'<a class="btn btn-secondary" href="{e(d["url"])}">Read all on {label}</a></div>')
+    return (f'<div class="rv-card"><span class="rv-src">{label}</span><strong>—</strong><div class="rv-stars"><span class="muted">★★★★★</span></div>'
+            f'<p class="rv-upd">Connects when the Google Business Profile is linked.</p><span class="btn btn-secondary is-off">Not connected yet</span></div>')
+
+quotes = [dict(r, src=lab) for k, lab in (('yelp', 'Yelp'), ('google', 'Google')) for r in RV[k].get('reviews', [])]
+quote_html = ''.join(
+    f'<figure class="rv-q"><div class="rv-stars">{stars(q["rating"])}</div><blockquote>{e(q["text"])}</blockquote>'
+    f'<figcaption>{e(q["author"])} · {e(q["date"])} · <a href="{e(q["url"])}">via {q["src"]}</a></figcaption></figure>' for q in quotes)
+quote_block = (f'<div class="rv-quotes">{quote_html}</div>' if quotes else
+    '<p class="note rv-none">Review excerpts appear here automatically once the Yelp and Google API keys are added. Ratings above come from the public listings.</p>')
+page('reviews/', 'Reviews', f'Phoenix Heating & Air is rated {YR["rating"]:.1f} on Yelp. Read reviews and share your experience.',
+     pg_hero('Customer reviews', f'Rated {YR["rating"]:.1f} on Yelp from {YR["count"]} reviews. Ratings refresh automatically every day.', [('Reviews', None)])
+     + f'<section class="band"><div class="wrap"><div class="rv-grid">{src_card("yelp", "Yelp")}{src_card("google", "Google")}'
+     + f'<div class="rv-card rv-ask"><h3>Had a great visit?</h3><p>Reviews help neighbors find a contractor they can trust. It takes about a minute.</p>'
+     + f'<a class="btn btn-primary" href="{e(YR["url"])}">Leave a review on Yelp</a></div></div>{quote_block}</div></section>'
+     + cta_band('Join our five-star customers.'))
 
 # FAQ
 page('faq/', 'FAQ', 'Answers to common questions about HVAC service, financing, scheduling and licensing at Phoenix Heating & Air.',
