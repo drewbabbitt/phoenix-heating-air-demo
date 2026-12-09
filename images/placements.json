@@ -44,17 +44,6 @@
     "why": "Crisp, tidy heat pump install; loses points for the mid-size Carrier badge that cannot be cropped."
   },
   {
-    "slot": "svc-smart-thermostats",
-    "file": "B/B-05-woman-thermostat-phone.jpg",
-    "score": 7,
-    "alt": "Woman in a white T-shirt adjusting a wall-mounted smart thermostat in a bright room",
-    "credit": "\"Woman adjusts smart home thermostat while holding smartphone in home setting.jpg\" by Shixart1985, CC BY 2.0, via Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "page_url": "https://commons.wikimedia.org/wiki/File:Woman_adjusts_smart_home_thermostat_while_holding_smartphone_in_home_setting.jpg",
-    "position": "center 40%",
-    "why": "Natural daylight, hand on a wall thermostat, clean white palette that matches the brand."
-  },
-  {
     "slot": "svc-commercial",
     "file": "A/A-02-commercial-rooftop-units.jpg",
     "score": 6,
@@ -185,5 +174,49 @@
     "page_url": "https://commons.wikimedia.org/wiki/File:Patterson_Plaza_Building.JPG",
     "position": "center 45%",
     "why": "Sunny, attractive Patterson landmark; small real-estate signs in the windows cost a point."
+  },
+  {
+    "slot": "svc-ac-installation",
+    "file": "U/U-sam-jotham-sutharson-gSvCiyLnCeU.jpg",
+    "score": 7,
+    "alt": "Residential air conditioning condenser outside a home in the rain",
+    "credit": "Photo: Sam Jotham Sutharson on Unsplash",
+    "license": "Unsplash License",
+    "page_url": "https://unsplash.com/photos/gSvCiyLnCeU",
+    "position": "center 45%",
+    "why": "Picked from Unsplash free results; downloaded by the site owner."
+  },
+  {
+    "slot": "about",
+    "file": "U/U-anton-savinov-lDwKKjlHL2Y.jpg",
+    "score": 7,
+    "alt": "Neatly organized wall of hand and power tools",
+    "credit": "Photo: Anton Savinov on Unsplash",
+    "license": "Unsplash License",
+    "page_url": "https://unsplash.com/photos/lDwKKjlHL2Y",
+    "position": "center 40%",
+    "why": "Picked from Unsplash free results; downloaded by the site owner."
+  },
+  {
+    "slot": "svc-smart-thermostats",
+    "file": "U/U-huum-3_nf1qKJGf4.jpg",
+    "score": 7,
+    "alt": "Hand pressing a modern digital thermostat on a white wall",
+    "credit": "Photo: HUUM on Unsplash",
+    "license": "Unsplash License",
+    "page_url": "https://unsplash.com/photos/3_nf1qKJGf4",
+    "position": "center 50%",
+    "why": "Picked from Unsplash free results; downloaded by the site owner."
+  },
+  {
+    "slot": "specials",
+    "file": "U/U-yanagi-_7huNth8Y2s.jpg",
+    "score": 7,
+    "alt": "Outdoor air conditioning unit beside a building in afternoon sun",
+    "credit": "Photo: yanagi on Unsplash",
+    "license": "Unsplash License",
+    "page_url": "https://unsplash.com/photos/_7huNth8Y2s",
+    "position": "70% 60%",
+    "why": "Picked from Unsplash free results; downloaded by the site owner."
   }
 ]
