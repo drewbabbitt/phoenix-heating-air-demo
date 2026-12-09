@@ -1,0 +1,450 @@
+[
+  {
+    "slug": "ceres",
+    "name": "Ceres",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Ceres, CA",
+    "meta": "Family-owned heating and air conditioning based in Ceres. Repair, replacement and maintenance for homes and businesses, with 24/7 emergency service.",
+    "home_base": true,
+    "intro": "Phoenix Heating & Air works out of our shop on Morgan Rd in Ceres, so this is the town we know best. We handle heating and cooling repair, replacement and maintenance for Ceres homes and businesses, and we take emergency calls 24/7.",
+    "local": {
+      "h": "Older Ceres homes and newer neighborhoods have different needs",
+      "p": "Ceres has a mix of older single-story homes near the center of town and newer subdivisions built over the last few decades. Older houses often have original ductwork that leaks into the attic and systems sized for a different era, while newer homes tend to have tighter construction and equipment that is coming up on its first replacement. Hwy 99 runs right through town, and the road dust and summer heat it brings make filter changes and coil cleaning more important than many people expect. We look at the whole system, not just the box outside, before recommending a repair or a replacement."
+    },
+    "common_calls": [
+      "AC not keeping up during triple-digit afternoons",
+      "Furnace tune-ups before the first cold, foggy mornings",
+      "Duct sealing and repair in older homes",
+      "Replacing aging systems with high-efficiency heat pumps",
+      "Commercial rooftop unit service for local businesses"
+    ],
+    "utility_note": "Most of Ceres gets electricity from TID (Turlock Irrigation District), with natural gas from PG&E. We can help you check what TID currently offers for efficient equipment and pick a system that makes sense for your rate plan.",
+    "faq": [
+      {
+        "q": "Is Phoenix Heating & Air actually based in Ceres?",
+        "a": "Yes, our shop is at 2818 Morgan Rd in Ceres. We are a family-owned company, and the owners have 20 years in the trade."
+      },
+      {
+        "q": "Do you handle after-hours breakdowns in Ceres?",
+        "a": "We offer 24/7 emergency service. Call (209) 606-2800 and tell us what the system is doing so we can plan the visit."
+      }
+    ],
+    "nearby": ["modesto", "keyes", "hughson"]
+  },
+  {
+    "slug": "modesto",
+    "name": "Modesto",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Modesto, CA",
+    "meta": "AC and furnace repair, replacement and maintenance in Modesto from a family-owned Ceres contractor. Residential and commercial, 24/7 emergency service.",
+    "home_base": false,
+    "intro": "Modesto is just across the Tuolumne River from our Ceres shop, a short drive for our technicians. We repair, maintain and replace heating and cooling systems in Modesto homes, rentals and commercial buildings.",
+    "local": {
+      "h": "Modesto's range of housing ages shows up in its HVAC systems",
+      "p": "Modesto has everything from early twentieth-century homes and postwar ranch houses to large newer subdivisions on the edges of town. Older homes may have been retrofitted with central air after the fact, which can mean undersized returns, long duct runs and hot back bedrooms. Winter brings tule fog and damp cold, and summer smoke from wildfires elsewhere in California can settle over the valley for days. That mix makes good filtration and a properly sized system worth the attention."
+    },
+    "common_calls": [
+      "Central air added to older homes with limited duct space",
+      "Uneven cooling between front rooms and back bedrooms",
+      "Upgraded filtration for wildfire smoke season",
+      "Furnace and heat pump repair during foggy winter stretches",
+      "Maintenance agreements for rental properties and offices"
+    ],
+    "utility_note": "Most Modesto homes get electricity from MID (Modesto Irrigation District) and natural gas from PG&E. Ask us about matching equipment to your MID rate plan and checking any current efficiency programs before you replace a system.",
+    "faq": [
+      {
+        "q": "Can you add central air to an older Modesto home?",
+        "a": "Often, yes, though older homes can need duct changes or a ductless system to do it well. We look at the attic, the electrical panel and the layout before recommending an approach."
+      },
+      {
+        "q": "What can help with wildfire smoke indoors?",
+        "a": "A higher-rated filter that your system is set up to handle, a sealed return and regular filter changes all make a difference. We can check whether your equipment can take a better filter without restricting airflow."
+      }
+    ],
+    "nearby": ["ceres", "salida", "riverbank"]
+  },
+  {
+    "slug": "turlock",
+    "name": "Turlock",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Turlock, CA",
+    "meta": "Heating and AC service in Turlock: repair, replacement, maintenance and 24/7 emergency calls from a family-owned, licensed Ceres HVAC company.",
+    "home_base": false,
+    "intro": "Phoenix Heating & Air serves Turlock homes, rentals and businesses from our base just up Hwy 99 in Ceres. We handle everything from a single repair visit to full system replacement.",
+    "local": {
+      "h": "Turlock homes, rentals and long cooling seasons",
+      "p": "Turlock has established neighborhoods of older single-story homes, plenty of newer tract housing, and a large rental market around CSU Stanislaus. Rentals tend to see systems run hard with filters that go unchanged, which shortens equipment life. Summers here are long and hot, and the farmland surrounding town adds dust that clogs outdoor coils. Regular maintenance and honest advice about when to repair or replace go a long way in this climate."
+    },
+    "common_calls": [
+      "Rental property AC repair and tenant turnover checkups",
+      "Outdoor coil cleaning after dusty harvest seasons",
+      "Replacing older systems with heat pumps",
+      "Thermostat upgrades and zoning for two-story homes",
+      "Commercial HVAC service for shops and offices"
+    ],
+    "utility_note": "Turlock is served by TID (Turlock Irrigation District) for electricity, with natural gas from PG&E. We can help you look at TID's current programs and time-of-use options when choosing new equipment.",
+    "faq": [
+      {
+        "q": "Do you work with landlords and property managers in Turlock?",
+        "a": "Yes, we service rental homes and small multi-unit properties. We can coordinate access with tenants and give owners clear repair-or-replace options."
+      },
+      {
+        "q": "How often should a Turlock AC system be serviced?",
+        "a": "Once a year before summer is a good baseline, with filter changes every one to three months. Homes near open farmland may need filters changed more often."
+      }
+    ],
+    "nearby": ["keyes", "denair", "hughson"]
+  },
+  {
+    "slug": "salida",
+    "name": "Salida",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Salida, CA",
+    "meta": "AC and heating repair, maintenance and replacement for Salida homes. Family-owned, licensed HVAC contractor based in Ceres with 24/7 emergency service.",
+    "home_base": false,
+    "intro": "Salida sits just north of Modesto along Hwy 99, and Phoenix Heating & Air covers it for residential and light commercial heating and cooling. We repair, maintain and replace systems of all major types.",
+    "local": {
+      "h": "Salida subdivisions and first-time system replacements",
+      "p": "Much of Salida's housing is in subdivisions built over the past few decades, along with older rural properties around the edges. Many of these homes are on their first or second system, and the original equipment was often builder-grade and sized by rule of thumb. Two-story layouts are common, and upstairs rooms can run several degrees warmer than downstairs during summer heat. A replacement is a good time to fix sizing and airflow problems rather than just swapping the unit."
+    },
+    "common_calls": [
+      "Upstairs rooms that stay hot in two-story homes",
+      "Replacing builder-grade original equipment",
+      "Load calculations to right-size a new system",
+      "Refrigerant leak diagnosis and repair",
+      "Seasonal maintenance for AC and furnace"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can check which utility serves your home and what rebates or rate plans are worth considering for new equipment.",
+    "faq": [
+      {
+        "q": "Why is my upstairs so much hotter than downstairs?",
+        "a": "Heat rises, and many two-story homes have ducts and returns that were not designed to handle it. Duct adjustments, added returns or zoning can help, and we will tell you which is likely to work."
+      },
+      {
+        "q": "Should I replace my original system or keep repairing it?",
+        "a": "It depends on the age, the repair cost and the refrigerant it uses. We give you the numbers on both options so you can decide."
+      }
+    ],
+    "nearby": ["modesto", "ripon", "riverbank"]
+  },
+  {
+    "slug": "riverbank",
+    "name": "Riverbank",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Riverbank, CA",
+    "meta": "Riverbank heating and air conditioning repair, tune-ups and installs from a family-owned Ceres HVAC company. Residential, commercial and 24/7 emergency.",
+    "home_base": false,
+    "intro": "Riverbank sits along the Stanislaus River northeast of Modesto, and Phoenix Heating & Air serves homes and businesses throughout town. We do repairs, tune-ups and full installations.",
+    "local": {
+      "h": "Older town-center homes and newer growth in Riverbank",
+      "p": "Riverbank has an older core of smaller homes along with newer neighborhoods that have filled in over the years. Older houses may still run wall furnaces or aging gas furnaces with ductwork that was never sealed. Being close to the river, winter mornings here can be especially foggy and damp, which makes reliable heat and good humidity balance matter. Newer homes tend to need attention to thermostat setup and airflow more than major repairs."
+    },
+    "common_calls": [
+      "Replacing wall furnaces with central or ductless systems",
+      "Gas furnace safety checks and repairs",
+      "Sealing and insulating older ductwork",
+      "AC repair during summer heat",
+      "Smart thermostat installation and setup"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can confirm which applies to you and help you compare equipment against your rate plan and any current rebates.",
+    "faq": [
+      {
+        "q": "Can you replace an old wall furnace?",
+        "a": "Yes. Depending on the house, that might mean a ductless heat pump, a new wall unit or a full ducted system, and we will walk you through the trade-offs."
+      },
+      {
+        "q": "How do I know if my furnace is safe to run?",
+        "a": "Signs to watch for include a yellow or flickering flame, soot, or a carbon monoxide alarm. If you notice any of these, turn the system off and call us for an inspection."
+      }
+    ],
+    "nearby": ["oakdale", "modesto", "escalon"]
+  },
+  {
+    "slug": "oakdale",
+    "name": "Oakdale",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Oakdale, CA",
+    "meta": "Oakdale AC and heating service for homes, ranch properties and businesses. Family-owned, licensed HVAC contractor with 24/7 emergency service.",
+    "home_base": false,
+    "intro": "Oakdale is on the eastern side of Stanislaus County, where the valley starts giving way to the foothills. Phoenix Heating & Air serves homes, ranch properties and businesses in and around town.",
+    "local": {
+      "h": "Ranch properties and in-town homes around Oakdale",
+      "p": "Oakdale has in-town neighborhoods of every age plus larger rural parcels and ranch homes outside the city limits. Rural properties may rely on propane furnaces, heat pumps or long refrigerant and duct runs to shops and outbuildings. Summer heat is just as intense here as elsewhere in the valley, and smoke from foothill and Sierra wildfires can reach town quickly. Systems on larger properties often need a plan that accounts for multiple buildings and longer service intervals."
+    },
+    "common_calls": [
+      "Heat pump installs for homes without natural gas",
+      "Propane furnace service and repair",
+      "Ductless systems for shops, garages and outbuildings",
+      "Air filtration upgrades for wildfire smoke",
+      "Commercial HVAC maintenance for local businesses"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. If your home runs on propane, a heat pump may be worth a look, and we can help you compare operating costs under your utility's current rates.",
+    "faq": [
+      {
+        "q": "Do you service homes outside Oakdale city limits?",
+        "a": "Yes, we work on rural and ranch properties around Oakdale. Let us know about outbuildings or long equipment runs when you call so we come prepared."
+      },
+      {
+        "q": "Is a heat pump a good fit if I use propane now?",
+        "a": "For many homes, a heat pump can lower heating costs compared with propane and also provides cooling. We can look at your home and give you a straight comparison."
+      }
+    ],
+    "nearby": ["riverbank", "escalon", "waterford"]
+  },
+  {
+    "slug": "hughson",
+    "name": "Hughson",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Hughson, CA",
+    "meta": "Hughson heating and AC repair, replacement and maintenance for homes and farm properties. Family-owned Ceres HVAC contractor, 24/7 emergency service.",
+    "home_base": false,
+    "intro": "Hughson is a short drive east of our Ceres shop, surrounded by orchards and farmland. Phoenix Heating & Air handles heating and cooling for homes in town and on the farm properties around it.",
+    "local": {
+      "h": "Small-town homes and orchard country around Hughson",
+      "p": "Hughson's in-town homes range from older single-story houses to newer infill neighborhoods, and many customers live on farm properties outside town. Orchard work and field dust during harvest coat outdoor units and load up filters faster than in more urban areas. Agricultural burning and summer smoke can also affect indoor air for stretches of the year. Older farmhouses frequently have mixed systems that were added onto over time and benefit from a fresh look at sizing and ductwork."
+    },
+    "common_calls": [
+      "Outdoor unit cleaning during and after harvest",
+      "Filtration upgrades for dust and smoke",
+      "System replacement in older farmhouses",
+      "Heat pump and furnace repair",
+      "Maintenance plans for homes and farm offices"
+    ],
+    "utility_note": "Hughson is in TID (Turlock Irrigation District) electric territory, with natural gas from PG&E where it is available. We can help you look at TID's current programs before choosing new equipment.",
+    "faq": [
+      {
+        "q": "Does orchard dust really affect my AC?",
+        "a": "Yes, dust buildup on the outdoor coil and filter makes the system work harder and can shorten its life. Rinsing the coil and changing filters more often during harvest helps."
+      },
+      {
+        "q": "Can you work on a farmhouse with an older, patched-together system?",
+        "a": "We see these often. We will assess what is there and lay out options from targeted repairs to a full replacement."
+      }
+    ],
+    "nearby": ["ceres", "waterford", "denair"]
+  },
+  {
+    "slug": "keyes",
+    "name": "Keyes",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Keyes, CA",
+    "meta": "Keyes AC and heating repair, installs and maintenance from a family-owned HVAC company in neighboring Ceres. Residential, commercial, 24/7 emergency.",
+    "home_base": false,
+    "intro": "Keyes is a small unincorporated community just south of Ceres along Hwy 99, a short drive from our shop. Phoenix Heating & Air serves homes and rural properties throughout the area.",
+    "local": {
+      "h": "Modest homes and rural lots in Keyes",
+      "p": "Keyes is mostly smaller single-story homes, manufactured homes and rural lots surrounded by farmland. Manufactured homes use different furnaces and duct layouts than site-built houses, and they need equipment rated for that use. The open land around town means plenty of dust in summer and heavy fog in winter. Simple, well-maintained systems and straightforward pricing matter here more than extra features."
+    },
+    "common_calls": [
+      "Manufactured home furnace and AC service",
+      "Package unit repair and replacement",
+      "Duct repair under floors and in crawlspaces",
+      "AC repair during summer heat",
+      "Heat pump replacement for older electric heat"
+    ],
+    "utility_note": "Keyes is in TID (Turlock Irrigation District) electric territory. We can help you check TID's current offerings and choose equipment that keeps summer cooling costs manageable.",
+    "faq": [
+      {
+        "q": "Do you work on manufactured homes?",
+        "a": "Yes. Manufactured homes need equipment approved for that use, and we install and repair those systems."
+      },
+      {
+        "q": "Is Keyes inside your regular service area?",
+        "a": "Yes, Keyes is right next to Ceres where our shop is located. Call (209) 606-2800 to schedule."
+      }
+    ],
+    "nearby": ["ceres", "turlock", "denair"]
+  },
+  {
+    "slug": "denair",
+    "name": "Denair",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Denair, CA",
+    "meta": "Denair heating and air conditioning service for homes and farm properties. Repairs, installs and tune-ups from a family-owned, licensed HVAC company.",
+    "home_base": false,
+    "intro": "Denair is a small unincorporated community east of Turlock, and Phoenix Heating & Air serves homes in town and on the surrounding farm properties. We handle repairs, tune-ups and replacements.",
+    "local": {
+      "h": "Country homes and older houses around Denair",
+      "p": "Many Denair homes are older single-story houses or country homes on larger lots, some well outside the center of town. Properties without natural gas often heat with propane or electric resistance heat, which can be expensive to run in winter. Summers are hot and dry, and nearby fields add dust and seasonal smoke from agricultural burning. A well-chosen heat pump or a properly maintained furnace can make a real difference in comfort and monthly costs."
+    },
+    "common_calls": [
+      "Replacing electric resistance heat with a heat pump",
+      "Propane furnace service",
+      "AC repair and coil cleaning",
+      "Duct inspection and sealing in older homes",
+      "Indoor air filtration for dust and smoke"
+    ],
+    "utility_note": "Denair is in TID (Turlock Irrigation District) electric territory. If you heat with electricity or propane today, we can help you compare a heat pump against your current costs under TID's rates.",
+    "faq": [
+      {
+        "q": "Is a heat pump worth it if I have electric baseboard or furnace heat?",
+        "a": "Heat pumps use far less electricity than resistance heat for the same warmth, so the savings can be significant. We can estimate what it would look like for your home."
+      },
+      {
+        "q": "Do you service rural properties outside Denair?",
+        "a": "Yes, we cover the country homes and farm properties around Denair. Just give us directions or gate details when you book."
+      }
+    ],
+    "nearby": ["turlock", "hughson", "keyes"]
+  },
+  {
+    "slug": "patterson",
+    "name": "Patterson",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Patterson, CA",
+    "meta": "Patterson AC and heating repair, replacement and maintenance for newer homes and businesses. Family-owned, licensed HVAC contractor with 24/7 service.",
+    "home_base": false,
+    "intro": "Patterson is on the west side of Stanislaus County near I-5, and Phoenix Heating & Air serves homes and businesses there. We repair, maintain and replace heating and cooling systems.",
+    "local": {
+      "h": "Newer subdivisions and west side conditions in Patterson",
+      "p": "Patterson has grown a great deal, and much of its housing is in newer subdivisions with two-story homes and relatively young equipment. Those systems tend to need maintenance, thermostat tuning and the occasional warranty-era repair rather than full replacement. The west side gets its share of summer heat and dust blowing off open land, which loads up filters and outdoor coils. Older homes near the original downtown have different needs, and we work on both."
+    },
+    "common_calls": [
+      "Maintenance on newer high-efficiency systems",
+      "Zoning and airflow fixes in two-story homes",
+      "Filter and coil service for windblown dust",
+      "AC repair in summer heat",
+      "Commercial HVAC service for local businesses"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can confirm which serves your home and help you set up your thermostat schedule around your time-of-use rate.",
+    "faq": [
+      {
+        "q": "My system is fairly new. Does it still need maintenance?",
+        "a": "Yes, yearly maintenance keeps newer systems running efficiently and catches small issues early. Many manufacturers also expect regular service to keep warranties in good standing."
+      },
+      {
+        "q": "Can a thermostat schedule really lower my bill?",
+        "a": "On a time-of-use rate, pre-cooling the house before the expensive hours and easing off during them can reduce costs. We can help you set that up."
+      }
+    ],
+    "nearby": ["ceres", "turlock", "modesto"]
+  },
+  {
+    "slug": "waterford",
+    "name": "Waterford",
+    "county": "Stanislaus County",
+    "title": "Heating and air conditioning in Waterford, CA",
+    "meta": "Waterford heating and air conditioning repair, tune-ups and replacement. Family-owned HVAC company serving homes and rural properties, 24/7 emergency.",
+    "home_base": false,
+    "intro": "Waterford sits along Hwy 132 and the Tuolumne River east of Modesto. Phoenix Heating & Air serves homes in town and the rural properties around it.",
+    "local": {
+      "h": "Older homes and river-country weather in Waterford",
+      "p": "Waterford is a small town with a lot of older single-story homes, some newer neighborhoods, and rural properties on the surrounding land. Older homes often have systems well past their expected life, sometimes with ductwork in poor shape. Being near the river and open farmland, winters bring dense fog and summers bring heat and dust. We focus on practical repairs and replacements that hold up in those conditions."
+    },
+    "common_calls": [
+      "Replacing systems at the end of their service life",
+      "Furnace repair on cold, foggy mornings",
+      "AC repair and refrigerant leak checks",
+      "Duct replacement in older homes",
+      "Seasonal tune-ups for heating and cooling"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can check which utility serves you and whether any current rebates apply to a new system.",
+    "faq": [
+      {
+        "q": "How do I know if my system is near the end of its life?",
+        "a": "Age, rising repair costs, uneven comfort and higher bills are the usual signs. We can inspect it and give you an honest read on repair versus replacement."
+      },
+      {
+        "q": "Do you work on homes outside Waterford proper?",
+        "a": "Yes, we serve the rural properties around Waterford as well as homes in town. Let us know about access details when you book."
+      }
+    ],
+    "nearby": ["hughson", "oakdale", "riverbank"]
+  },
+  {
+    "slug": "escalon",
+    "name": "Escalon",
+    "county": "San Joaquin County",
+    "title": "Heating and air conditioning in Escalon, CA",
+    "meta": "Escalon AC and furnace service for homes and farm properties in San Joaquin County. Family-owned, licensed HVAC contractor with 24/7 emergency service.",
+    "home_base": false,
+    "intro": "Escalon is a small farming town in San Joaquin County, just across the county line from Stanislaus. Phoenix Heating & Air serves homes in town and on the farm properties around it.",
+    "local": {
+      "h": "Farm country homes on the San Joaquin County side",
+      "p": "Escalon is surrounded by orchards and farmland, and many customers live on agricultural properties outside the town center. In-town homes are mostly single-story houses of varying ages, with some newer neighborhoods. Agricultural dust and seasonal burning affect indoor air quality, and summer heat puts steady load on cooling systems. Farm properties may also have shops or offices that need their own heating and cooling."
+    },
+    "common_calls": [
+      "AC repair and maintenance through the summer",
+      "Ductless systems for shops and farm offices",
+      "Filtration for agricultural dust and smoke",
+      "Furnace and heat pump replacement",
+      "Pre-season tune-ups for heating and cooling"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can confirm your utility and help you look at current rebates and rate plans before choosing equipment.",
+    "faq": [
+      {
+        "q": "Do you serve Escalon even though it is in San Joaquin County?",
+        "a": "Yes, Escalon is part of our regular service area. We work on both sides of the county line."
+      },
+      {
+        "q": "Can you add cooling to a farm shop or office?",
+        "a": "Yes, ductless mini-splits are often a good fit for shops and outbuildings. We can size one for the space and how you use it."
+      }
+    ],
+    "nearby": ["ripon", "riverbank", "oakdale"]
+  },
+  {
+    "slug": "ripon",
+    "name": "Ripon",
+    "county": "San Joaquin County",
+    "title": "Heating and air conditioning in Ripon, CA",
+    "meta": "Ripon heating and air conditioning repair, installs and maintenance. Family-owned, licensed HVAC company serving San Joaquin County, 24/7 emergency.",
+    "home_base": false,
+    "intro": "Ripon sits along Hwy 99 just north of the Stanislaus River, on the San Joaquin County side. Phoenix Heating & Air serves Ripon homes and businesses with repairs, maintenance and new installations.",
+    "local": {
+      "h": "Established homes and newer neighborhoods in Ripon",
+      "p": "Ripon has a well-kept older core and a good share of newer subdivisions, plus almond orchards right up to the edges of town. Newer homes generally have more efficient equipment but still need regular maintenance, while older houses may be ready for a full replacement and duct work. Fog from the river bottom is common in winter, and summer brings heat along with orchard dust. We match the recommendation to the house rather than pushing one type of system."
+    },
+    "common_calls": [
+      "High-efficiency system replacements",
+      "Heat pump conversions from gas furnaces",
+      "Coil and filter service during orchard season",
+      "Thermostat and zoning upgrades",
+      "Commercial HVAC repair and maintenance"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can confirm which serves your home and point you toward any current rebates for efficient equipment.",
+    "faq": [
+      {
+        "q": "Should I switch from a gas furnace to a heat pump?",
+        "a": "It can make sense, especially if your AC is due for replacement at the same time. We will compare costs and comfort for your specific home."
+      },
+      {
+        "q": "Do you work on commercial buildings in Ripon?",
+        "a": "Yes, we handle commercial heating and cooling as well as residential. Call to set up a service visit or a maintenance plan."
+      }
+    ],
+    "nearby": ["salida", "manteca", "escalon"]
+  },
+  {
+    "slug": "manteca",
+    "name": "Manteca",
+    "county": "San Joaquin County",
+    "title": "Heating and air conditioning in Manteca, CA",
+    "meta": "Manteca AC and heating repair, replacement and maintenance for homes and businesses. Family-owned, licensed HVAC contractor with 24/7 emergency service.",
+    "home_base": false,
+    "intro": "Manteca is in San Joaquin County where Hwy 99 and Hwy 120 meet, and Phoenix Heating & Air serves homes and businesses across the city. We repair, maintain and replace all major types of heating and cooling equipment.",
+    "local": {
+      "h": "Fast-growing Manteca and its many newer homes",
+      "p": "Manteca has added a large number of new subdivisions, so many homes have relatively young systems alongside older neighborhoods closer to downtown. Newer homes often have equipment installed quickly during construction, and issues like low refrigerant charge or poor duct connections can show up years later. Older homes are more likely to need a full replacement and duct repair. Long summer heat and winter fog mean systems here work hard in both seasons."
+    },
+    "common_calls": [
+      "Diagnosing comfort problems in newer construction",
+      "Duct connection and airflow repairs",
+      "System replacement in older neighborhoods",
+      "Heat pump installation and repair",
+      "Commercial HVAC service for retail and offices"
+    ],
+    "utility_note": "Depending on your address, your electricity may come from PG&E, MID or TID. We can help you confirm your utility and set up your system to work with your time-of-use rate.",
+    "faq": [
+      {
+        "q": "My Manteca home is newer but some rooms are never comfortable. Why?",
+        "a": "Common causes include disconnected or kinked ducts, undersized returns and incorrect refrigerant charge from the original install. We test airflow and system performance to find the actual cause."
+      },
+      {
+        "q": "Is Manteca within your service area?",
+        "a": "Yes, we serve Manteca along with Ripon, Escalon and the rest of the area. Call (209) 606-2800 to schedule."
+      }
+    ],
+    "nearby": ["ripon", "escalon", "salida"]
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "ac-repair",
+    "name": "AC repair",
+    "title": "AC repair in Ceres and Modesto",
+    "meta": "AC repair in Ceres, Modesto, Turlock and Stanislaus County. Family-owned, 24/7 emergency service. Call Phoenix Heating & Air at (209) 606-2800.",
+    "icon": "wrench",
+    "intro": "When your air conditioner quits in the middle of a Valley summer, you need someone who shows up, finds the actual problem and explains it plainly. Phoenix Heating & Air repairs central air systems for homes and businesses across Ceres, Modesto, Turlock and Stanislaus County. Our owners bring 20 years in the trade, and emergency service is available 24/7.",
+    "signs_title": "Signs you need AC repair",
+    "signs": [
+      "Warm or barely cool air from the vents",
+      "The outdoor unit hums but the fan does not spin",
+      "Ice on the refrigerant lines or indoor coil",
+      "Water pooling near the indoor unit",
+      "The system turns on and off every few minutes",
+      "Electric bills climbing without a change in use"
+    ],
+    "what_we_do_title": "What our AC repair covers",
+    "what_we_do": [
+      {"h": "Electrical diagnosis", "p": "We test capacitors, contactors, wiring and breakers, which are some of the most common causes of a system that will not start."},
+      {"h": "Refrigerant leak checks", "p": "Low refrigerant means a leak somewhere. We locate it, explain repair options and recharge to the manufacturer's specification."},
+      {"h": "Motor and compressor service", "p": "We check condenser fan motors, blower motors and compressor operation to pinpoint which component has failed."},
+      {"h": "Drain and coil problems", "p": "We clear clogged condensate lines, address frozen coils and check airflow so the problem does not come right back."}
+    ],
+    "process": [
+      "Call or book online and tell us what the system is doing",
+      "A technician arrives, inspects the system and tests the likely causes",
+      "We explain what we found and the repair options before any work starts",
+      "We make the repair and confirm the system is cooling properly before we leave"
+    ],
+    "valley_note": {
+      "h": "Built for Central Valley heat",
+      "p": "Summer highs here sit in the 90s from June through September, with regular days over 100°F. That puts long run times on an air conditioner, and weak parts tend to fail during the hottest stretch. A quick repair at the first sign of trouble usually costs less than waiting for a full breakdown."
+    },
+    "faqs": [
+      {"q": "Do you offer emergency AC repair?", "a": "Yes. We offer 24/7 emergency service for homes and businesses in Ceres, Modesto, Turlock and the surrounding area. Call (209) 606-2800 any time."},
+      {"q": "Should I repair or replace my air conditioner?", "a": "Most central AC systems last about 12 to 15 years. If yours is near that age, needs a major part like a compressor, or uses older R-22 refrigerant, replacement is often the better value. We will give you an honest comparison either way."},
+      {"q": "Why is my AC running but not cooling?", "a": "Common causes include a dirty air filter, a failed capacitor or fan motor, a refrigerant leak or a frozen coil. Check and replace the filter first, then call us if the problem continues."},
+      {"q": "Can I prevent AC breakdowns?", "a": "Regular maintenance catches worn parts and dirty coils before they cause a failure. Our $79.99 maintenance and inspection includes a full system inspection, cleaning, a safety check and performance testing."}
+    ],
+    "cta": "Get your AC running again with a local, family-owned team.",
+    "related": ["ac-installation", "smart-thermostats", "ductwork"]
+  },
+  {
+    "slug": "ac-installation",
+    "name": "AC installation",
+    "title": "AC installation in Ceres, Modesto and Turlock",
+    "meta": "New air conditioner installation in Ceres, Modesto and Turlock. Correct sizing, efficient SEER2 systems and clean installs from Phoenix Heating & Air.",
+    "icon": "snow",
+    "intro": "A new air conditioner is a long-term investment, and how it is sized and installed matters as much as the equipment itself. Phoenix Heating & Air installs central air systems for homes and businesses throughout Stanislaus County. We help you choose a system that fits your house, your budget and Valley summers.",
+    "signs_title": "Signs it may be time for a new AC",
+    "signs": [
+      "The system is 12 to 15 years old or older",
+      "Repairs are becoming frequent or expensive",
+      "It uses R-22 refrigerant, which is no longer produced",
+      "Some rooms never get comfortable",
+      "Cooling costs keep rising year over year",
+      "The system runs constantly on hot afternoons"
+    ],
+    "what_we_do_title": "What our AC installation includes",
+    "what_we_do": [
+      {"h": "Load calculation", "p": "We size the system based on your home's square footage, insulation, windows and sun exposure instead of simply matching the old unit."},
+      {"h": "Equipment options", "p": "We walk through efficiency levels, measured in SEER2, and newer refrigerants such as R-454B so you can compare upfront cost against operating cost."},
+      {"h": "Professional installation", "p": "We set the equipment, connect refrigerant lines and electrical, and handle removal of the old system."},
+      {"h": "Startup and testing", "p": "We check refrigerant charge, airflow and thermostat operation, then show you how to use and care for the new system."}
+    ],
+    "process": [
+      "We visit your home to assess the current system, ductwork and cooling needs",
+      "You get clear options with written pricing so you can compare",
+      "We schedule and complete the installation, including removal of the old equipment",
+      "We test the new system and walk you through operation and maintenance"
+    ],
+    "valley_note": {
+      "h": "Sized for long, hot summers",
+      "p": "With regular 100°F days, a system that is too small will run nonstop and still fall behind, while an oversized one cycles too often and wears out early. A proper load calculation matters more here than in milder climates. Higher-efficiency equipment also pays back faster when it runs as many hours as it does in the Valley."
+    },
+    "faqs": [
+      {"q": "How long does an AC installation take?", "a": "Most residential replacements are completed in one day. Jobs that involve new ductwork or changes to the electrical service can take longer, and we will tell you up front."},
+      {"q": "What does SEER2 mean?", "a": "SEER2 is the current federal rating for cooling efficiency. A higher number means the system uses less electricity to deliver the same cooling, which matters in a climate where AC runs for months."},
+      {"q": "What is R-454B?", "a": "R-454B is one of the newer refrigerants replacing R-410A in new equipment because it has a much lower global warming potential. New systems are designed for it, and we will explain what that means for your installation."},
+      {"q": "Are there rebates for a new system?", "a": "PG&E, MID and TID sometimes offer rebates or programs for high-efficiency equipment, and availability changes over time. We can help you check what currently applies to your home."}
+    ],
+    "cta": "Schedule an in-home estimate for a new air conditioner.",
+    "related": ["heat-pumps", "ductwork", "smart-thermostats"]
+  },
+  {
+    "slug": "furnace-repair",
+    "name": "Furnace repair",
+    "title": "Furnace repair in Ceres and Modesto",
+    "meta": "Gas furnace repair in Ceres, Modesto and Turlock. Safety checks, ignition and blower repairs, 24/7 emergency service. Call (209) 606-2800.",
+    "icon": "flame",
+    "intro": "Valley winters are mild, but cold, foggy mornings still call for a furnace that starts reliably and runs safely. Phoenix Heating & Air repairs gas furnaces for homes and businesses across Ceres, Modesto, Turlock and Stanislaus County. Every repair visit includes attention to safety, not just getting the heat back on.",
+    "signs_title": "Signs you need furnace repair",
+    "signs": [
+      "No heat, or the furnace will not ignite",
+      "The blower runs but the air stays cool",
+      "Burning, gas or unusual smells",
+      "Banging, squealing or rattling noises",
+      "A yellow or flickering burner flame",
+      "The furnace shuts off before the house warms up"
+    ],
+    "what_we_do_title": "What our furnace repair covers",
+    "what_we_do": [
+      {"h": "Ignition and flame sensors", "p": "We clean or replace igniters and flame sensors, two of the most common reasons a furnace starts and then shuts down."},
+      {"h": "Blower and motor repair", "p": "We diagnose blower motors, belts and control boards that keep warm air from moving through the house."},
+      {"h": "Safety inspection", "p": "We check the heat exchanger, venting and gas connections and test for carbon monoxide."},
+      {"h": "Controls and limit switches", "p": "We test thermostats, pressure switches and limit switches that can shut a furnace down to protect it."}
+    ],
+    "process": [
+      "Call us and describe what the furnace is doing",
+      "A technician inspects the furnace and runs safety checks",
+      "We explain the problem and repair options before starting work",
+      "We complete the repair and confirm safe, steady heating"
+    ],
+    "valley_note": {
+      "h": "Furnaces that sit idle most of the year",
+      "p": "In the Central Valley, a furnace may sit unused from spring through late fall. Dust settles on burners and sensors, and problems often show up on the first cold morning. A check before the heating season helps avoid a no-heat call in December."
+    },
+    "faqs": [
+      {"q": "What should I do if I smell gas?", "a": "Leave the house right away, avoid using switches or open flames, and call PG&E or 911 from outside. Once the gas is shut off and the area is safe, we can inspect and repair the furnace."},
+      {"q": "Why does my furnace turn on and then shut off?", "a": "A dirty flame sensor, a clogged filter or an overheating limit switch are common causes. Replacing the filter is a good first step, and we can diagnose it from there."},
+      {"q": "How long does a furnace last?", "a": "Gas furnaces commonly last about 15 to 20 years with regular maintenance. Age, repair history and safety condition all factor into whether repair or replacement makes more sense."},
+      {"q": "Is a cracked heat exchanger dangerous?", "a": "Yes. A cracked heat exchanger can allow combustion gases, including carbon monoxide, into your living space. If we find one, we will show you and explain your options."}
+    ],
+    "cta": "Get safe, reliable heat back with a local technician.",
+    "related": ["heat-pumps", "indoor-air-quality", "smart-thermostats"]
+  },
+  {
+    "slug": "heat-pumps",
+    "name": "Heat pumps",
+    "title": "Heat pump installation and repair in Stanislaus County",
+    "meta": "Heat pump installation and repair in Ceres, Modesto and Turlock. One system for efficient cooling and heating. Phoenix Heating & Air, (209) 606-2800.",
+    "icon": "cycle",
+    "intro": "A heat pump cools your home in summer and heats it in winter with one outdoor unit, using electricity instead of gas. Phoenix Heating & Air installs, repairs and maintains heat pumps for homes and businesses across Stanislaus County. We will help you decide whether a heat pump fits your home and how it compares to a traditional AC and furnace.",
+    "signs_title": "Signs a heat pump needs attention",
+    "signs": [
+      "Weak heating or cooling in either season",
+      "The unit stays in defrost mode for long periods",
+      "Heavy ice that does not clear from the outdoor coil",
+      "Backup or auxiliary heat running constantly",
+      "Grinding, rattling or loud buzzing outdoors",
+      "Sudden jumps in your electric bill"
+    ],
+    "what_we_do_title": "Our heat pump services",
+    "what_we_do": [
+      {"h": "New installations", "p": "We size and install ducted heat pump systems, including replacements for an existing AC and gas furnace."},
+      {"h": "Repairs", "p": "We diagnose reversing valves, defrost controls, refrigerant leaks, capacitors and fan motors."},
+      {"h": "Maintenance", "p": "We clean coils, check refrigerant charge and test operation in both heating and cooling modes."},
+      {"h": "System comparisons", "p": "We explain operating costs, comfort and electrical requirements so you can compare a heat pump with an AC and furnace side by side."}
+    ],
+    "process": [
+      "We review your current system, electrical panel and comfort goals",
+      "You get clear options, including heat pump and conventional choices where they make sense",
+      "We install or repair the system and set up controls for both modes",
+      "We test heating and cooling operation and explain how to get the best efficiency"
+    ],
+    "valley_note": {
+      "h": "Well suited to Valley winters",
+      "p": "Heat pumps are most efficient when winter temperatures stay above freezing, which describes most Central Valley winters. The same unit handles summer cooling, so one system covers the full year. Efficiency ratings for cooling (SEER2) and heating (HSPF2) are both worth comparing."
+    },
+    "faqs": [
+      {"q": "How does a heat pump heat a house?", "a": "A heat pump moves heat rather than creating it by burning fuel. In winter it pulls heat from the outdoor air and brings it inside, and in summer it reverses to move heat out of the house."},
+      {"q": "Can a heat pump replace my AC and furnace?", "a": "In many Valley homes, yes. A heat pump paired with an indoor air handler can provide both cooling and heating through your existing ductwork, depending on its condition and your electrical service."},
+      {"q": "Is a heat pump cheaper to run than a gas furnace?", "a": "It depends on your utility rates, the equipment efficiency and how your home is insulated. We can walk through the comparison using your current PG&E, MID or TID rates."},
+      {"q": "Why is there steam coming off my heat pump in winter?", "a": "That is usually normal defrost operation, when the unit briefly melts frost off the outdoor coil. If the coil stays iced over or defrost runs constantly, call us for a check."}
+    ],
+    "cta": "Find out if a heat pump is the right fit for your home.",
+    "related": ["ac-installation", "furnace-repair", "smart-thermostats"]
+  },
+  {
+    "slug": "ductwork",
+    "name": "Ductwork",
+    "title": "Ductwork repair and replacement in Ceres and Modesto",
+    "meta": "Duct repair, sealing and replacement in Ceres, Modesto and Turlock. Fix hot rooms, dust and wasted energy. Phoenix Heating & Air, (209) 606-2800.",
+    "icon": "duct",
+    "intro": "Your ducts carry every bit of heated and cooled air in the house, and leaks or crushed runs waste energy you are already paying for. Phoenix Heating & Air inspects, repairs, seals and replaces ductwork for homes and businesses in Ceres, Modesto, Turlock and Stanislaus County. Good ductwork helps any system, new or old, perform the way it should.",
+    "signs_title": "Signs of duct problems",
+    "signs": [
+      "Rooms that are much hotter or colder than others",
+      "Weak airflow from some vents",
+      "More dust in the house than usual",
+      "Torn, crushed or disconnected ducts in the attic",
+      "Musty smells when the system runs",
+      "High bills despite a working system"
+    ],
+    "what_we_do_title": "Our ductwork services",
+    "what_we_do": [
+      {"h": "Inspection", "p": "We check accessible ducts in the attic or crawlspace for leaks, disconnections, crushed sections and damaged insulation."},
+      {"h": "Repair and sealing", "p": "We reconnect loose runs and seal leaks at joints and connections with approved materials."},
+      {"h": "Replacement", "p": "We replace aging or damaged duct systems with properly sized, insulated ducts."},
+      {"h": "Airflow balancing", "p": "We adjust and, where needed, redesign runs to improve comfort in rooms that never seem to keep up."}
+    ],
+    "process": [
+      "We inspect the duct system and note leaks, damage and airflow issues",
+      "We explain what we found, with photos when possible, and lay out options",
+      "We repair, seal or replace the affected sections",
+      "We check airflow at the registers to confirm the improvement"
+    ],
+    "valley_note": {
+      "h": "Attic ducts and summer heat",
+      "p": "Many Valley homes run their ducts through the attic, where summer temperatures can climb well above the outdoor high. Leaks there pull hot, dusty attic air into the system and push cooled air out. ENERGY STAR estimates that a typical home loses 20 to 30 percent of the air moving through its ducts to leaks and poor connections."
+    },
+    "faqs": [
+      {"q": "How do I know if my ducts are leaking?", "a": "Uneven room temperatures, extra dust and high bills are common clues. A visual inspection and, when needed, a duct leakage test give a clear answer."},
+      {"q": "Do I need new ducts with a new AC?", "a": "Not always. If your ducts are in good shape and properly sized, they can often be reused. California's Title 24 energy code may require duct leakage testing and sealing when a system is replaced, and we will explain what applies."},
+      {"q": "How long does ductwork last?", "a": "Duct systems often last 20 years or more, but flexible ducts in hot attics can break down sooner. Damage from pests, foot traffic or past work is also common."},
+      {"q": "Will sealing ducts lower my bills?", "a": "Sealing leaks means more of the air you pay to heat and cool actually reaches your rooms. Results vary by home, but improved comfort is usually noticeable right away."}
+    ],
+    "cta": "Book a duct inspection and find out where your air is going.",
+    "related": ["indoor-air-quality", "ac-installation", "ac-repair"]
+  },
+  {
+    "slug": "indoor-air-quality",
+    "name": "Indoor air quality",
+    "title": "Indoor air quality in Modesto and Stanislaus County",
+    "meta": "Air filtration, purification and humidity solutions in Ceres, Modesto and Turlock. Cleaner air through smoke, pollen and dust seasons.",
+    "icon": "air",
+    "intro": "Your HVAC system moves all the air in your home many times a day, which makes it the best place to filter and clean it. Phoenix Heating & Air helps homes and businesses across Stanislaus County reduce dust, pollen and smoke indoors. We recommend practical upgrades based on your system and your household, not a one-size package.",
+    "signs_title": "Signs your indoor air could be better",
+    "signs": [
+      "Dust returns quickly after cleaning",
+      "Allergy symptoms that ease when you leave the house",
+      "Smoke odor indoors during fire season",
+      "Musty or stale smells",
+      "Filters that clog faster than expected",
+      "Dry air that irritates skin, eyes or sinuses in winter"
+    ],
+    "what_we_do_title": "Our indoor air quality services",
+    "what_we_do": [
+      {"h": "Upgraded filtration", "p": "We install media filter cabinets and help you choose a MERV rating that captures fine particles without choking your system's airflow."},
+      {"h": "Air purification", "p": "We install whole-home purification options, such as UV lights, that work through your existing ductwork."},
+      {"h": "Humidity control", "p": "We add whole-home humidifiers for dry winter air when your home needs it."},
+      {"h": "Ventilation", "p": "We evaluate ventilation and fresh air options so your home is not sealed up with stale air."}
+    ],
+    "process": [
+      "We talk through your concerns, such as allergies, dust or smoke",
+      "We inspect your system, filter setup and ductwork",
+      "We recommend specific options and explain what each one does",
+      "We install the upgrades and show you how to maintain them"
+    ],
+    "valley_note": {
+      "h": "Valley air has seasons too",
+      "p": "Stanislaus County sees spring pollen, dust from fields and roads, agricultural burning and wildfire smoke in late summer and fall. Fine particles from smoke easily make their way indoors. A higher MERV filter, often in the MERV 11 to 13 range when your system can handle it, captures much more of these particles than a basic filter."
+    },
+    "faqs": [
+      {"q": "What MERV rating should I use?", "a": "Many homes do well with MERV 8 to 13. Higher ratings catch smaller particles, but a filter that is too restrictive for your system can reduce airflow. We can tell you what your equipment supports."},
+      {"q": "How often should I change my air filter?", "a": "Standard 1-inch filters typically need replacement every 1 to 3 months, and more often during smoke season or if you have pets. Thicker media filters usually last longer."},
+      {"q": "Can my HVAC system help during wildfire smoke?", "a": "Yes. Running the fan with a good filter recirculates and cleans indoor air. Keep windows closed, and check your filter after heavy smoke days since it may clog faster."},
+      {"q": "Do air purifiers remove odors?", "a": "Some technologies help with odors and others focus on particles. We will explain which options target your specific concern before you decide."}
+    ],
+    "cta": "Breathe easier at home with a system built for Valley air.",
+    "related": ["ductwork", "ac-repair", "furnace-repair"]
+  },
+  {
+    "slug": "smart-thermostats",
+    "name": "Smart thermostats",
+    "title": "Smart thermostat installation in Ceres and Modesto",
+    "meta": "Smart thermostat installation in Ceres, Modesto and Turlock. Proper wiring, compatibility checks and setup for your system. Call (209) 606-2800.",
+    "icon": "thermostat",
+    "intro": "A smart thermostat lets you schedule, adjust and monitor your system from your phone, and it can cut energy use when set up correctly. Phoenix Heating & Air installs and configures smart thermostats for homes and businesses across Stanislaus County. We make sure the thermostat is compatible with your equipment and wired correctly the first time.",
+    "signs_title": "Signs it is time to upgrade your thermostat",
+    "signs": [
+      "Your thermostat is old, manual or hard to read",
+      "The temperature setting does not match how the house feels",
+      "You forget to adjust it when leaving the house",
+      "The system short cycles or runs too long",
+      "You recently installed a new AC, furnace or heat pump",
+      "You want to control your system from your phone"
+    ],
+    "what_we_do_title": "Our smart thermostat services",
+    "what_we_do": [
+      {"h": "Compatibility check", "p": "We confirm the thermostat works with your system type, whether it is a single-stage, multi-stage or heat pump setup."},
+      {"h": "Wiring and C-wire", "p": "Many smart thermostats need a common wire for steady power. We add one or install an adapter when needed."},
+      {"h": "Setup and scheduling", "p": "We connect the thermostat to Wi-Fi, set your schedule and configure system settings correctly."},
+      {"h": "Troubleshooting", "p": "We fix thermostats that lose power, disconnect or do not control the system as expected."}
+    ],
+    "process": [
+      "We check your existing thermostat wiring and HVAC equipment",
+      "We help you choose a compatible thermostat if you do not already have one",
+      "We install, wire and configure the thermostat for your system",
+      "We test heating and cooling and walk you through the app"
+    ],
+    "valley_note": {
+      "h": "Useful on time-of-use rates",
+      "p": "Many utilities, including PG&E, offer time-of-use rate plans where electricity costs more in late afternoon and evening. A smart thermostat can pre-cool your home earlier in the day and ease off during peak hours. On a 100°F afternoon, that scheduling can make a real difference."
+    },
+    "faqs": [
+      {"q": "Will a smart thermostat work with my system?", "a": "Most work with common gas furnace, AC and heat pump systems, but some older or specialty systems need a specific model. We confirm compatibility before installing."},
+      {"q": "What is a C-wire?", "a": "A C-wire, or common wire, provides continuous power to the thermostat. Without it, some smart thermostats lose power or behave unpredictably."},
+      {"q": "Can a smart thermostat lower my bills?", "a": "It can when the schedule fits how you live. Savings come from not heating or cooling an empty house and from avoiding peak rate hours."},
+      {"q": "Can I install it myself?", "a": "Many people do, but miswiring can damage the thermostat or equipment, especially on heat pumps and multi-stage systems. Professional installation makes sure everything is set up correctly."}
+    ],
+    "cta": "Get a smart thermostat installed and set up right.",
+    "related": ["heat-pumps", "ac-installation", "ac-repair"]
+  },
+  {
+    "slug": "commercial",
+    "name": "Commercial HVAC",
+    "title": "Commercial HVAC service in Stanislaus County",
+    "meta": "Commercial HVAC repair, installation and maintenance in Ceres, Modesto and Turlock. 24/7 emergency service for businesses. Call (209) 606-2800.",
+    "icon": "building",
+    "intro": "When the heating or cooling goes down at your business, it affects employees, customers and inventory. Phoenix Heating & Air provides commercial HVAC repair, installation and maintenance for businesses across Ceres, Modesto, Turlock and Stanislaus County. Our owners bring 20 years in the trade, and emergency service is available 24/7.",
+    "signs_title": "Signs your commercial system needs service",
+    "signs": [
+      "Uneven temperatures across offices or zones",
+      "Complaints from staff or customers about comfort",
+      "Rooftop units running constantly in summer",
+      "Rising utility costs without a change in operations",
+      "Unusual noises, leaks or odors",
+      "No regular maintenance schedule in place"
+    ],
+    "what_we_do_title": "Our commercial HVAC services",
+    "what_we_do": [
+      {"h": "Repair", "p": "We diagnose and repair rooftop units, split systems and commercial controls, with emergency service when you need it."},
+      {"h": "Installation and replacement", "p": "We size and install new equipment for offices, retail spaces and other light commercial buildings."},
+      {"h": "Preventive maintenance", "p": "We set up scheduled maintenance to clean coils, change filters, check belts and catch problems before they cause downtime."},
+      {"h": "Controls and thermostats", "p": "We install and program thermostats and controls to match your business hours and reduce wasted run time."}
+    ],
+    "process": [
+      "Contact us with your building details and the issue or project",
+      "We assess your equipment and schedule work around your business hours where possible",
+      "We provide clear findings and options before starting repairs or replacement",
+      "We complete the work and set up a maintenance plan if you want one"
+    ],
+    "valley_note": {
+      "h": "Keeping businesses cool through summer",
+      "p": "Rooftop units in the Central Valley sit in direct sun through months of 90°F to 100°F+ weather. Dust and pollen load up coils and filters faster here, which cuts capacity right when demand peaks. Regular maintenance helps keep equipment running through the busiest season."
+    },
+    "faqs": [
+      {"q": "What types of businesses do you serve?", "a": "We work with offices, retail stores, restaurants and other light commercial buildings in Ceres, Modesto, Turlock and across Stanislaus County. Call us to talk through your building and equipment."},
+      {"q": "Do you offer commercial emergency service?", "a": "Yes. We provide 24/7 emergency service for businesses. Call (209) 606-2800 any time."},
+      {"q": "How often should commercial HVAC be maintained?", "a": "Many businesses schedule maintenance at least twice a year, before the cooling and heating seasons. Buildings with heavy use or dusty conditions may benefit from more frequent filter changes."},
+      {"q": "Can you work around our business hours?", "a": "We schedule work around your operations whenever possible to limit disruption for staff and customers."}
+    ],
+    "cta": "Keep your business comfortable with a dependable local HVAC partner.",
+    "related": ["ac-repair", "indoor-air-quality", "smart-thermostats"]
+  }
+]
