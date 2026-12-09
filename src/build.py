@@ -143,7 +143,7 @@ for old, new in [('href="#services">AC repair', f'href="{BASE}services/ac-repair
                  ('href="#plans">Maintenance plans', f'href="{BASE}maintenance-plans/">Maintenance plans')]:
     FOOTER_HTML = FOOTER_HTML.replace(old, new)
 FOOTER_HTML = FOOTER_HTML.replace('<li>phoenixheatandair.com</li>',
-    f'<li><a href="{BASE}service-area/">Service area</a></li><li><a href="{BASE}faq/">FAQ</a></li><li><a href="{BASE}reviews/">Reviews</a></li><li><a href="{BASE}privacy/">Privacy</a></li><li><a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">Verify Lic. #1135124 at CSLB</a></li>')
+    f'<li><a href="{BASE}service-area/">Service area</a></li><li><a href="{BASE}faq/">FAQ</a></li><li><a href="{BASE}reviews/">Reviews</a></li><li><a href="{BASE}privacy/">Privacy</a></li><li><a href="{BASE}credits/">Photo credits</a></li><li><a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">Verify Lic. #1135124 at CSLB</a></li>')
 MBAR_HTML = MBAR.replace('href="#book"', f'href="{BASE}book/"')
 
 def localize(body, home):
@@ -195,20 +195,56 @@ def page(path, title, desc, body, active='', home=False, js=''):
 
 PAGES = []
 
+
+# ------------------------------------------------------------ images -------
+# images/placements.json is written by the image review: [{slot,file,alt,credit,license,page_url,position}]
+STOCK_SRC = ROOT / 'images' / 'candidates'
+PLACE = {}
+_pf = ROOT / 'images' / 'placements.json'
+if _pf.exists():
+    for it in json.loads(_pf.read_text()):
+        if it.get('file') and (STOCK_SRC / it['file']).exists():
+            PLACE[it['slot']] = it
+STOCK_OUT = OUT / 'assets' / 'img' / 'stock'
+def img_url(it):
+    STOCK_OUT.mkdir(parents=True, exist_ok=True)
+    name = Path(it['file']).name
+    dst = STOCK_OUT / name
+    if not dst.exists():
+        shutil.copy(STOCK_SRC / it['file'], dst)
+        os.system(f'sips -Z 1280 -s format jpeg -s formatOptions 55 "{dst}" --out "{dst}" >/dev/null 2>&1')
+    return f'{BASE}assets/img/stock/{name}'
+def needs_credit(it):
+    lic = (it.get('license') or '').lower()
+    return 'by' in lic and 'unsplash' not in lic and 'pexels' not in lic
+def figure(slot, cls='pg-fig'):
+    it = PLACE.get(slot)
+    if not it:
+        return ''
+    cap = f'<figcaption>{e(it["credit"])}</figcaption>' if needs_credit(it) and it.get('credit') else ''
+    pos = e(it.get('position') or 'center')
+    return f'<figure class="{cls}"><img src="{img_url(it)}" alt="{e(it.get("alt",""))}" loading="lazy" style="object-position:{pos}">{cap}</figure>'
+
 # ------------------------------------------------------- components --------
 def crumbs(items):
     li = ''.join(f'<li><a href="{BASE}{u}">{e(n)}</a></li>' if u is not None else f'<li aria-current="page">{e(n)}</li>' for n,u in items)
     return f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{BASE}">Home</a></li>{li}</ol></nav>'
 
-def pg_hero(title, lead, trail, extra=''):
-    return f'''<section class="pg-hero band"><div class="wrap">
-  {crumbs(trail)}
+def pg_hero(title, lead, trail, extra='', slot=None, banner=False):
+    fig = figure(slot, 'pg-fig') if slot and not banner else ''
+    inner = f"""{crumbs(trail)}
   <h1>{e(title)}</h1>
   <p class="lead">{lead}</p>
   <div class="pg-ctas"><a class="btn btn-primary" href="{BASE}book/">Book service</a><a class="btn btn-secondary" href="{TEL}">Call {PHONE}</a></div>
   <ul class="pg-trust"><li>{CHECK}CSLB Lic. #1135124</li><li>{CHECK}5.0 on Yelp</li><li>{CHECK}24/7 emergency service</li><li>{CHECK}Family-owned in Ceres</li></ul>
-  {extra}
-</div></section>'''
+  {extra}"""
+    if fig:
+        out = f'<section class="pg-hero band has-img"><div class="wrap"><div class="pg-hero-txt">{inner}</div>{fig}</div></section>'
+    else:
+        out = f'<section class="pg-hero band"><div class="wrap">{inner}</div></section>'
+    if slot and banner and PLACE.get(slot):
+        out += f'<section class="pg-banner">{figure(slot, "pg-wide")}</section>'
+    return out
 
 ASIDE = f'''<aside class="pg-aside">
   <div class="aside-card">
@@ -242,6 +278,16 @@ def card(href, ic, title, text):
 RV = json.loads((DATA / 'reviews.json').read_text())
 YR = RV['yelp']
 HERO = HERO.replace('<b>5.0</b> on Yelp', f'<b>{YR["rating"]:.1f}</b> on Yelp ({YR["count"]} reviews)')
+
+# home: photo backgrounds on the two dark service cards, photo in "What to expect"
+CARD_CSS = ''
+for n in (1, 6):
+    it = PLACE.get(f'home-services-card-{n}')
+    if it:
+        CARD_CSS += f'.s-services .s-card:nth-child({n}){{background:linear-gradient(180deg,rgba(29,33,39,.55),rgba(29,33,39,.92)),url("{img_url(it)}") center/cover!important}}\n'
+if PLACE.get('home-process'):
+    PROCESS = PROCESS.replace('<section class="s-process band">', '<section class="s-process band">' + f'<div class="wrap process-fig">{figure("home-process", "pg-wide short")}</div>', 1)
+
 # Home
 page('', 'Home', 'Heating and air conditioning repair, installation and maintenance in Ceres, Modesto and Stanislaus County. Family-owned, CSLB Lic. #1135124.',
      HERO + TRUST + HERO_JS + OFFER + TEAM + SERVICES_GRID + TOOLS + SVC_JS + PLANS + MONEY + AREA + PROCESS + MID_JS + CONTACT + FAQ + CT_JS,
@@ -249,13 +295,13 @@ page('', 'Home', 'Heating and air conditioning repair, installation and maintena
 
 # Services index
 page('services/', 'HVAC services', 'AC repair and installation, furnace repair, heat pumps, ductwork, indoor air quality, smart thermostats and commercial HVAC in Ceres and Modesto.',
-     pg_hero('Heating and air conditioning services', 'Repair, replacement and maintenance for homes and light commercial buildings, on every major brand.', [('Services', None)])
+     pg_hero('Heating and air conditioning services', 'Repair, replacement and maintenance for homes and light commercial buildings, on every major brand.', [('Services', None)], slot='services')
      + SERVICES_GRID + TOOLS + SVC_JS + cta_band('Not sure what you need? Start with a diagnosis.'), active='services/')
 
 # Service detail pages
 for s in services:
     rel = ''.join(card(f'{BASE}services/{r}/', SVC[r]['icon'], SVC[r]['name'], SVC[r]['intro'].split('. ')[0] + '.') for r in s['related'] if r in SVC)
-    body = pg_hero(s['title'], e(s['intro']), [('Services', 'services/'), (s['name'], None)]) + f'''
+    body = pg_hero(s['title'], e(s['intro']), [('Services', 'services/'), (s['name'], None)], slot='svc-' + s['slug']) + f'''
 <section class="band pg-body"><div class="wrap pg-grid">
   <div class="pg-main">
     <div class="pg-block"><h2>{e(s['signs_title'])}</h2><ul class="chk">{''.join(f'<li>{CHECK}<span>{e(x)}</span></li>' for x in s['signs'])}</ul></div>
@@ -273,14 +319,14 @@ for s in services:
 # Service area index
 town_cards = ''.join(f'<a class="tcard" href="{BASE}service-area/{t["slug"]}/">{icon("pin")}<div><h3>{e(t["name"])}{" <small>Home base</small>" if t.get("home_base") else ""}</h3><p>{e(t["county"])}</p></div></a>' for t in towns)
 page('service-area/', 'Service area', 'Phoenix Heating & Air serves Ceres, Modesto, Turlock, Salida, Riverbank, Oakdale and communities across Stanislaus and San Joaquin counties.',
-     pg_hero('Serving Ceres and the surrounding area', 'Based on Morgan Road in Ceres, with same-day service across most of Stanislaus County.', [('Service area', None)])
+     pg_hero('Serving Ceres and the surrounding area', 'Based on Morgan Road in Ceres, with same-day service across most of Stanislaus County.', [('Service area', None)], slot='service-area', banner=True)
      + f'<section class="band"><div class="wrap"><div class="cards-towns">{town_cards}</div></div></section>' + cta_band("Don't see your town? Call and ask."), active='service-area/')
 
 # Town pages
 svc_links = ''.join(f'<li><a href="{BASE}services/{s["slug"]}/">{e(s["name"])}</a></li>' for s in services)
 for t in towns:
     near = ''.join(f'<a class="tcard" href="{BASE}service-area/{n}/">{icon("pin")}<div><h3>{e(TOWN[n]["name"])}</h3><p>{e(TOWN[n]["county"])}</p></div></a>' for n in t['nearby'] if n in TOWN)
-    body = pg_hero(t['title'], e(t['intro']), [('Service area', 'service-area/'), (t['name'], None)]) + f'''
+    body = pg_hero(t['title'], e(t['intro']), [('Service area', 'service-area/'), (t['name'], None)], slot='town-' + t['slug'], banner=True) + f'''
 <section class="band pg-body"><div class="wrap pg-grid">
   <div class="pg-main">
     <div class="pg-block"><h2>{e(t['local']['h'])}</h2><p class="prose">{e(t['local']['p'])}</p></div>
@@ -297,16 +343,16 @@ for t in towns:
 
 # Maintenance plans
 page('maintenance-plans/', 'Maintenance plans', 'HVAC maintenance plans with two tune-ups a year, priority scheduling and repair discounts in Ceres and Modesto.',
-     pg_hero('Maintenance plans', 'Two tune-ups a year, priority scheduling during heat waves and discounts on repairs. Month to month, cancel anytime.', [('Maintenance plans', None)])
+     pg_hero('Maintenance plans', 'Two tune-ups a year, priority scheduling during heat waves and discounts on repairs. Month to month, cancel anytime.', [('Maintenance plans', None)], slot='maintenance-plans')
      + PLANS + OFFER + PROCESS + MID_JS + cta_band('Keep your system running all summer.'), active='maintenance-plans/')
 
 # Specials
 page('specials/', 'Specials', 'Current Phoenix Heating & Air specials: $79.99 maintenance and thorough inspection, free estimates on new systems and financing.',
-     pg_hero('Current specials', 'Mention the offer when you call or book online.', [('Specials', None)]) + OFFER + MONEY + cta_band('Book your $79.99 tune-up.'), active='specials/')
+     pg_hero('Current specials', 'Mention the offer when you call or book online.', [('Specials', None)], slot='specials') + OFFER + MONEY + cta_band('Book your $79.99 tune-up.'), active='specials/')
 
 # Financing & rebates
 page('financing/', 'Financing and rebates', 'Financing options and utility rebates for new heating and cooling systems in the Central Valley.',
-     pg_hero('Financing and rebates', 'Monthly payment options on qualifying equipment, and help with PG&amp;E, MID and TID rebates.', [('Financing and rebates', None)])
+     pg_hero('Financing and rebates', 'Monthly payment options on qualifying equipment, and help with PG&amp;E, MID and TID rebates.', [('Financing and rebates', None)], slot='financing')
      + MONEY + f"""<section class="band"><div class="wrap"><h2>Rebate programs by utility</h2><p class="lead">Programs change during the year. We check current offers for your address before you choose equipment.</p>
 <div class="cards3 refs">
   <a class="mcard" href="https://www.tid.org/">{icon("building")}<h3>TID customers</h3><p>Turlock Irrigation District serves Turlock, Ceres, Hughson, Denair, Keyes and nearby areas.</p><span class="more">Visit tid.org →</span></a>
@@ -318,7 +364,7 @@ page('financing/', 'Financing and rebates', 'Financing options and utility rebat
 
 # About
 page('about/', 'About us', 'Phoenix Heating & Air is a family-owned HVAC contractor in Ceres, CA with 20 years in the trade. CSLB Lic. #1135124.',
-     pg_hero('About Phoenix Heating &amp; Air', 'Owner-operated out of Ceres, with 20 years in the trade and a simple promise: rising above the rest to keep you comfortable.', [('About', None)])
+     pg_hero('About Phoenix Heating &amp; Air', 'Owner-operated out of Ceres, with 20 years in the trade and a simple promise: rising above the rest to keep you comfortable.', [('About', None)], slot='about')
      + TEAM + PROCESS + AREA + MID_JS + cta_band('Work with a local crew.'), active='about/')
 
 # Reviews (data refreshed daily by src/fetch_reviews.py via the official APIs)
@@ -342,7 +388,7 @@ quote_html = ''.join(
 quote_block = (f'<div class="rv-quotes">{quote_html}</div>' if quotes else
     '<p class="note rv-none">Review excerpts appear here automatically once the Yelp and Google API keys are added. Ratings above come from the public listings.</p>')
 page('reviews/', 'Reviews', f'Phoenix Heating & Air is rated {YR["rating"]:.1f} on Yelp. Read reviews and share your experience.',
-     pg_hero('Customer reviews', f'Rated {YR["rating"]:.1f} on Yelp from {YR["count"]} reviews. Ratings refresh automatically every day.', [('Reviews', None)])
+     pg_hero('Customer reviews', f'Rated {YR["rating"]:.1f} on Yelp from {YR["count"]} reviews. Ratings update from the public listings.', [('Reviews', None)], slot='reviews')
      + f'<section class="band"><div class="wrap"><div class="rv-grid">{src_card("yelp", "Yelp")}{src_card("google", "Google")}'
      + f'<div class="rv-card rv-ask"><h3>Had a great visit?</h3><p>Reviews help neighbors find a contractor they can trust. It takes about a minute.</p>'
      + f'<a class="btn btn-primary" href="{e(YR["url"])}">Leave a review on Yelp</a></div></div>{quote_block}</div></section>'
@@ -353,6 +399,7 @@ page('faq/', 'FAQ', 'Answers to common questions about HVAC service, financing, 
      pg_hero('Frequently asked questions', 'Straight answers about service, pricing, scheduling and licensing.', [('FAQ', None)]) + FAQ)
 
 # Contact
+CONTACT = CONTACT.replace('<section id="contact" class="s-contact band">', '<section id="contact" class="s-contact band">' + (f'<div class="wrap contact-fig">{figure("contact", "pg-wide short")}</div>' if PLACE.get('contact') else ''), 1)
 page('contact/', 'Contact', 'Contact Phoenix Heating & Air in Ceres, CA. Call (209) 606-2800, 24/7 emergency service.',
      CONTACT + CT_JS + f'''<section class="band map-band"><div class="wrap map-grid">
   <div><h2>Visit or send mail</h2><p class="lead">2818 Morgan Rd, Ceres, CA 95307</p><p class="note">Service calls are by appointment. Emergency line open 24/7.</p></div>
@@ -361,6 +408,8 @@ page('contact/', 'Contact', 'Contact Phoenix Heating & Air in Ceres, CA. Call (2
 
 # Book
 book_hero = HERO.replace('<h1>Heating and air conditioning in Ceres, Modesto and Stanislaus County</h1>', '<h1>Book heating or air conditioning service</h1>')
+if PLACE.get('book'):
+    book_hero = book_hero.replace('<div class="s-hero-card" id="book">', '<div class="book-col">' + figure('book', 'book-fig') + '<div class="s-hero-card" id="book">', 1).replace('</form>\n      </div>\n    </div>', '</form>\n      </div>\n    </div></div>', 1)
 page('book/', 'Book service', 'Book HVAC service online with Phoenix Heating & Air. Pick a day and arrival window and we confirm by text.',
      book_hero + HERO_JS + TRUST, home=False)
 
@@ -373,6 +422,14 @@ page('privacy/', 'Privacy policy', 'How Phoenix Heating & Air handles informatio
 <h2>Contact</h2><p>Questions about this policy: (209) 606-2800 or Info.phoenixheatingair@gmail.com.</p>
 </div></section>''')
 
+
+# Photo credits
+if PLACE:
+    rows = ''.join(f'<li><a href="{e(it.get("page_url",""))}">{e(it.get("alt") or it["slot"])}</a><span>{e(it.get("credit") or "")} · {e(it.get("license") or "")}</span></li>' for it in PLACE.values())
+    page('credits/', 'Photo credits', 'Credits and licenses for photos used on this site.',
+         pg_hero('Photo credits', 'Stock and reference photos used under their licenses. The service van photo is the business\'s own.', [('Photo credits', None)])
+         + f'<section class="band"><div class="wrap"><ul class="credits">{rows}</ul></div></section>')
+
 # 404
 page('404.html', 'Page not found', 'Page not found.',
      pg_hero('Page not found', 'That page moved or never existed. Try one of these instead, or call us.', [('Not found', None)])
@@ -381,7 +438,7 @@ page('404.html', 'Page not found', 'Page not found.',
 # ------------------------------------------------------------ assets -------
 (OUT / 'assets' / 'css').mkdir(parents=True, exist_ok=True)
 (OUT / 'assets' / 'js').mkdir(parents=True, exist_ok=True)
-css = '\n'.join(css_all) + '\n' + (ROOT / 'src' / 'pages.css').read_text()
+css = '\n'.join(css_all) + '\n' + (ROOT / 'src' / 'pages.css').read_text() + '\n' + CARD_CSS
 (OUT / 'assets' / 'css' / 'site.css').write_text(css)
 shutil.copy(ROOT / 'src' / 'site.js', OUT / 'assets' / 'js' / 'site.js')
 (IMG / 'favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#c4321e"/><path d="M16 5c1.2 4 6 7 6 13a6 6 0 0 1-12 0c0-3.1 1.6-5.3 3.4-7 .2 2.6 1.1 4.2 2.6 5-.9-4-.6-7.5 0-11z" fill="#fff"/></svg>')

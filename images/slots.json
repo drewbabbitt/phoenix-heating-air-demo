@@ -1,0 +1,22 @@
+[
+  {"slot":"home-services-card-1","page":"Home + /services/ — dark feature card 'AC repair' in the services grid","needs":"Technician repairing an outdoor AC condenser","shape":"landscape 4:3, shown small (~560px wide) behind dark overlay"},
+  {"slot":"home-services-card-6","page":"Home + /services/ — dark feature card 'Indoor air quality & filtration'","needs":"Air filter, vent or purifier, clean and bright","shape":"landscape 4:3, shown small behind dark overlay"},
+  {"slot":"home-process","page":"Home — 'What to expect' section (call, diagnosis, written price, work done right)","needs":"Technician talking with a homeowner / explaining options","shape":"landscape 16:9"},
+  {"slot":"svc-ac-repair","page":"/services/ac-repair/ hero image","needs":"Technician working on an outdoor condenser or with gauges","shape":"landscape 16:10, ~1200px wide"},
+  {"slot":"svc-ac-installation","page":"/services/ac-installation/ hero","needs":"New, clean outdoor AC unit(s) beside a home, or installation in progress","shape":"landscape 16:10"},
+  {"slot":"svc-furnace-repair","page":"/services/furnace-repair/ hero","needs":"Gas furnace, burners/flame, or technician servicing a furnace","shape":"landscape 16:10"},
+  {"slot":"svc-heat-pumps","page":"/services/heat-pumps/ hero","needs":"Heat pump outdoor unit or ductless mini-split indoor head","shape":"landscape 16:10"},
+  {"slot":"svc-ductwork","page":"/services/ductwork/ hero","needs":"Attic ductwork / flex duct / sheet-metal duct","shape":"landscape 16:10"},
+  {"slot":"svc-indoor-air-quality","page":"/services/indoor-air-quality/ hero","needs":"Air filter replacement, purifier, clean air vent","shape":"landscape 16:10"},
+  {"slot":"svc-smart-thermostats","page":"/services/smart-thermostats/ hero","needs":"Smart thermostat on a wall, hand adjusting it","shape":"landscape 16:10"},
+  {"slot":"svc-commercial","page":"/services/commercial/ hero","needs":"Commercial rooftop package units","shape":"landscape 16:10"},
+  {"slot":"maintenance-plans","page":"/maintenance-plans/ hero","needs":"Tune-up / inspection: gauges, cleaning a condenser coil, technician checking a system","shape":"landscape 16:10"},
+  {"slot":"specials","page":"/specials/ hero ($79.99 maintenance & inspection)","needs":"Bright tune-up / maintenance image, condenser being cleaned","shape":"landscape 16:10"},
+  {"slot":"financing","page":"/financing/ hero (financing & utility rebates)","needs":"Comfortable home interior or a new efficient system at a California home","shape":"landscape 16:10"},
+  {"slot":"service-area","page":"/service-area/ hero","needs":"Central Valley / Stanislaus County landscape (orchards, farmland, valley at golden hour)","shape":"wide 21:9 banner"},
+  {"slot":"about","page":"/about/ hero (family-owned, local crew). NOTE: the real van photo already sits in the team section","needs":"Technician tools / hands at work, or a California neighborhood","shape":"landscape 16:10"},
+  {"slot":"contact","page":"/contact/ hero","needs":"Person on the phone scheduling, or a friendly front-door arrival","shape":"landscape 16:10"},
+  {"slot":"book","page":"/book/ beside the booking form","needs":"Technician arriving / homeowner at door / calendar-phone scheduling","shape":"portrait or square"},
+  {"slot":"reviews","page":"/reviews/ hero","needs":"Relaxed, comfortable homeowner or family at home","shape":"landscape 16:10"},
+  {"slot":"town-<slug>","page":"/service-area/<slug>/ hero for each of the 14 towns","needs":"A verified real photo of THAT town only (from candidates/C). Leave empty if none.","shape":"wide 21:9 banner"}
+]

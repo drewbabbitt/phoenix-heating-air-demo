@@ -1,0 +1,189 @@
+[
+  {
+    "slot": "home-services-card-1",
+    "file": "A/A-01-ac-repair-condenser-gauges.jpg",
+    "score": 7,
+    "alt": "Technician in a blue polo checking an outdoor AC condenser with refrigerant gauge hoses and a meter",
+    "credit": "Photo: \"Air Conditioning Repairs\" by KOMUnews via Flickr, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page_url": "https://www.flickr.com/photos/12801018@N00/9130025365",
+    "position": "30% center",
+    "why": "Only real hands-on condenser repair shot; reused from the AC repair hero (allowed: no alternative, different page type), crop left of the tripod legs at the right edge."
+  },
+  {
+    "slot": "svc-ac-repair",
+    "file": "A/A-01-ac-repair-condenser-gauges.jpg",
+    "score": 7,
+    "alt": "Technician in a blue polo checking an outdoor AC condenser with refrigerant gauge hoses and a meter",
+    "credit": "Photo: \"Air Conditioning Repairs\" by KOMUnews via Flickr, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page_url": "https://www.flickr.com/photos/12801018@N00/9130025365",
+    "position": "center 40%",
+    "why": "Authentic technician-at-condenser repair scene with gauges, no logos, sharp and naturally lit."
+  },
+  {
+    "slot": "home-services-card-6",
+    "file": "B/B-09-air-purifier-hardwood.jpg",
+    "score": 6,
+    "alt": "White air purifier on a hardwood floor beside a sofa in a sunlit living room",
+    "credit": "\"Air Purifier (Levoit LV-H133) (49318568107).jpg\" by Home Air Quality Guides, CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_LV-H133)_(49318568107).jpg",
+    "position": "center 60%",
+    "why": "Clean, bright purifier with no visible brand; portrait frame crops acceptably to a small 4:3 card."
+  },
+  {
+    "slot": "svc-heat-pumps",
+    "file": "A/A-14-split-heat-pump-carrier.jpg",
+    "score": 6,
+    "alt": "Compact white heat pump outdoor unit on a pad between trimmed shrubs and lawn",
+    "credit": "Photo: \"Carrier Outdoor Split Air Conditioner Heat Pump System (55005181522)\" by Tony Webster via Wikimedia Commons, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Carrier_Outdoor_Split_Air_Conditioner_Heat_Pump_System_(55005181522).jpg",
+    "position": "center 55%",
+    "why": "Crisp, tidy heat pump install; loses points for the mid-size Carrier badge that cannot be cropped."
+  },
+  {
+    "slot": "svc-smart-thermostats",
+    "file": "B/B-05-woman-thermostat-phone.jpg",
+    "score": 7,
+    "alt": "Woman in a white T-shirt adjusting a wall-mounted smart thermostat in a bright room",
+    "credit": "\"Woman adjusts smart home thermostat while holding smartphone in home setting.jpg\" by Shixart1985, CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Woman_adjusts_smart_home_thermostat_while_holding_smartphone_in_home_setting.jpg",
+    "position": "center 40%",
+    "why": "Natural daylight, hand on a wall thermostat, clean white palette that matches the brand."
+  },
+  {
+    "slot": "svc-commercial",
+    "file": "A/A-02-commercial-rooftop-units.jpg",
+    "score": 6,
+    "alt": "Aerial view of a commercial roof lined with rows of condensing units, two technicians in hard hats working between them",
+    "credit": "Photo: chooyutshing via Flickr (Public Domain Mark 1.0; no attribution required)",
+    "license": "Public Domain Mark 1.0",
+    "page_url": "https://www.flickr.com/photos/25802865@N08/54752357237",
+    "position": "center 50%",
+    "why": "Only commercial rooftop shot with people at work; heavily processed and the building's own sign is unreadable at web size, so it just clears the bar."
+  },
+  {
+    "slot": "financing",
+    "file": "B/B-15-bright-living-room.jpg",
+    "score": 6,
+    "alt": "Bright living room with a gray tufted sofa, two cane chairs and large sunlit windows",
+    "credit": "\"Free minimal living room dog\" via rawpixel, CC0 1.0 (no attribution required)",
+    "license": "CC0 1.0",
+    "page_url": "https://www.rawpixel.com/image/5927351/photo-image-public-domain-house-dog",
+    "position": "center 60%",
+    "why": "Bright, airy, comfortable interior with no off-brand elements; soft faded edit but on-brand white."
+  },
+  {
+    "slot": "service-area",
+    "file": "C/C-valley-04-stanislaus-river-knights-ferry.jpg",
+    "score": 7,
+    "alt": "Knights Ferry covered bridge over the Stanislaus River with golden oak-dotted foothills under a clear blue sky",
+    "credit": "Photo: David Berry, CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Stanislaus_River_Knights_Ferry.jpg",
+    "position": "center 38%",
+    "why": "Classic Stanislaus County scenery; the 21:9 crop keeps bridge, hills and river and drops the swimmers at the bottom."
+  },
+  {
+    "slot": "contact",
+    "file": "B/B-12-phone-on-sofa.jpg",
+    "score": 6,
+    "alt": "Close-up of hands holding a smartphone while sitting on a sofa",
+    "credit": "\"Person sitting indoors using a phone while resting on a sofa in a casual setting closeup.jpg\" by Shixart1985, CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Person_sitting_indoors_using_a_phone_while_resting_on_a_sofa_in_a_casual_setting_closeup.jpg",
+    "position": "center 55%",
+    "why": "Simple, neutral 'reach us by phone' image, shallow depth of field, no faces or logos."
+  },
+  {
+    "slot": "reviews",
+    "file": "B/B-10-couple-relaxing-sofa.jpg",
+    "score": 7,
+    "alt": "Older couple laughing together while relaxing on a sofa at home",
+    "credit": "\"Couple enjoys time together at home while relaxing on the sofa.jpg\" by Shixart1985, CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Couple_enjoys_time_together_at_home_while_relaxing_on_the_sofa.jpg",
+    "position": "center 35%",
+    "why": "Warm, candid moment that reads as genuinely happy customers rather than a posed grin."
+  },
+  {
+    "slot": "town-ceres",
+    "file": "C/C-ceres.jpg",
+    "score": 7,
+    "alt": "Ceres Community Center entrance with its curved tower and columned canopy",
+    "credit": "Photo: Ryanx7, CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ceres_Community_Center.jpg",
+    "position": "center 40%",
+    "why": "Verified Ceres landmark, clean architecture in soft warm light, the home town."
+  },
+  {
+    "slot": "town-modesto",
+    "file": "C/C-modesto.jpg",
+    "score": 8,
+    "alt": "The Modesto Arch reading 'Water Wealth Contentment Health' over I Street downtown",
+    "credit": "Photo: Carl Skaggs, Public Domain, via Wikimedia Commons",
+    "license": "Public Domain",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Modesto_Arch_(cropped).JPG",
+    "position": "center center",
+    "why": "Iconic, instantly recognizable Modesto landmark, already close to banner proportions."
+  },
+  {
+    "slot": "town-turlock",
+    "file": "C/C-turlock.jpg",
+    "score": 6,
+    "alt": "Tree-lined downtown Main Street in Turlock with the historic Berg Block building",
+    "credit": "Photo: Intothewoods29, Public Domain, via Wikimedia Commons",
+    "license": "Public Domain",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Turlock_Main_Street.JPG",
+    "position": "center 45%",
+    "why": "Sunny, clearly Turlock downtown; dated compact-camera look keeps it at 6."
+  },
+  {
+    "slot": "town-oakdale",
+    "file": "C/C-oakdale.jpg",
+    "score": 6,
+    "alt": "'Welcome to Oakdale, Cowboy Capital of the World' sign against a blue sky",
+    "credit": "Photo: Mmrvideo, CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Welcome_to_Oakdale.jpg",
+    "position": "center 5%",
+    "why": "Distinctive Oakdale welcome sign; a top-anchored crop keeps the sign and drops most of the club-emblem plaques below."
+  },
+  {
+    "slot": "town-hughson",
+    "file": "C/C-hughson.jpg",
+    "score": 8,
+    "alt": "City of Hughson water tower lit by low golden sun against a clear blue sky",
+    "credit": "Photo: Ryanx7, CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Hughson_California_Water_Tower.jpg",
+    "position": "center 30%",
+    "why": "Clean, well-lit, unmistakably Hughson, with open sky on the right for headline text."
+  },
+  {
+    "slot": "town-keyes",
+    "file": "C/C-keyes.jpg",
+    "score": 6,
+    "alt": "Aerial view of Keyes with Highway 99 cutting through a grid of orchards and farmland",
+    "credit": "Photo: formulanone, CC BY-SA 2.0, via Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Keyes_California_Aerial.jpg",
+    "position": "center 60%",
+    "why": "Verified Keyes aerial that captures the small-town-in-farmland character; a little hazy."
+  },
+  {
+    "slot": "town-patterson",
+    "file": "C/C-patterson.jpg",
+    "score": 6,
+    "alt": "Historic Plaza Building with a red tile roof on a tree-lined corner in downtown Patterson",
+    "credit": "Photo: NewmanHouse2004, CC BY-SA 3.0, via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Patterson_Plaza_Building.JPG",
+    "position": "center 45%",
+    "why": "Sunny, attractive Patterson landmark; small real-estate signs in the windows cost a point."
+  }
+]
